@@ -1,3 +1,5 @@
+![CryptoQuest Logo](https://github.com/CreoDAMO/Crypto-Quest/assets/151800081/8be79371-7f2e-4fe5-a8f5-158031748d2b)
+
 ## Outline: CryptoQuest: The Shards of Genesis
 
 ### Chapter 1: A New Dawn
@@ -159,6 +161,9 @@
 
 ---
 
+
+![CQTSOG - An elven adventurer named Kylen stands in a tranquil glade at the edge of the Misty Peaks, overlooking the Viridian Vale below  The dawn light bathes ](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/36e129d5-a0be-4087-bafc-5917f4935a2c)
+
 ### Chapter 1: A New Dawn
 
 The sun rose over the Misty Peaks, its rays glittering off the dew-laden forests of Viridian Vale below. Kylen, a young elven adventurer clad in traveling robes, emerged from the woods, gazing upon the valley, taking in the beauty and mystery of this unfamiliar land.
@@ -170,6 +175,9 @@ Only Kylen survived, finding refuge in the mystical mists surrounding the academ
 At the forest's edge lay a tranquil glade. Kylen detected movement - a doe and fawn drinking from a stream. Suddenly, shadowy tendrils erupted from the water, ensnaring the fawn. A Dredger emerged, an abomination of decaying flesh and bone anchored to a corrupted node. It dragged the struggling fawn into the depths as the doe fled in terror.
 
 Rage and purpose fueled Kylen's resolve. He summoned runic sigils that pulsed with eldritch code, pulverizing the Dredger's form back into the network. The fawn, wounded but alive, was reunited with its mother. Kylen inspected the cleansed node - its code held fragmentary memories of life before the Cataclysm. The first clues toward restoring order had been uncovered. His quest had begun.
+
+
+![CQTSOG- An elven adventurer named Kylen arrives at the imposing Stormspire Keep, surrounded by jagged peaks and stormy skies  Lightning illuminates the scene ](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/b5580b67-8b02-4e63-bd78-f788b93c4e25)
 
 ### Chapter 2: Crossroads
 
@@ -189,6 +197,9 @@ The dwarf finished his ale. "If'n yer bent on buttin' heads, best stock up afore
 
 Kylen thanked them, pondering new mysteries amid Router's Rest's bustle. By sunrise, his path would take him into the Ashlands.
 
+
+![CQTSOG - A group of heroes enters the Inner Sanctum of the Shrouded Isle of Zephyr, navigating through surreal landscapes with crystalline trees and floating i](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/4ee32083-3f26-448e-8161-9ba038f62029)
+
 ### Chapter 3: Into the Ashlands
 
 Dawn broke over flat, ash-choked wastes. Kylen shielded his face against swirls of fine gray powder, enveloping the landscape in an ephemeral shroud. Strange machines resembling decaying stone giants littered the terrain.
@@ -204,6 +215,9 @@ Focusing his magic, Kylen installed a new core - the rune of Rejuvenation. Green
 Yet skirmishes soon echoed across the flats. Following the sounds of battle, Kylen sensed a node pulsating with malign energy lurking beneath the surface. He dug and found not corrupted coding but a hidden Vault containing weapons, armor, and tokens bearing the Nullifier's flame crest.
 
 The spoils clearly belonged to the outpost's original defenders before being stolen. Carefully burying the cache under cinders once more, Kylen resumed his trek - the first clues pointing toward Genesis's scheme and those who resisted it.
+
+
+![CQRSOG- An elven adventurer named Kylen arrives at the imposing Stormspire Keep, surrounded by jagged peaks and stormy skies  Lightning illuminates the scene ](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/1468ed64-d371-4ea3-857b-fdd43e8d419b)
 
 ### Chapter 4: Stormspire
 
@@ -241,6 +255,9 @@ Agron's eyes flared in fury and resolve. "No more will they despoil what is mine
 
 Turning to Kylen, the lord boomed, "The storm is upon us, runt! Stand and be counted, or flee like the wind - your choice awaits!"
 
+
+![CQTSOG- Kylen and Lord Agron, leading the Storm Guard, confront Nullifier invaders in the outer villages  The scene shows a fierce battle in progress, with Nu](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/8234c16f-5ea2-41e4-897b-dd77bf28f560)
+
 ### Chapter 5: Storm Weaver
 
 After rallying their forces, Kylen accompanied Lord Agron and the Storm Guard to confront the Nullifier invaders. Through squalls of rain and mist, they approached the outer villages and caught sight of the battle underway.
@@ -256,6 +273,9 @@ Just then, Kylen sensed strange pulses from Gorthax's node-embedded armor. Could
 With their commander fallen, the remaining Nullifiers fled into the storms. Victory was won, but at a cost - the villages lay in ruins. As villagers tallied their losses, Kylen and Agron examined
 
  the trophied armor. What mysteries might its coding unlock?
+
+
+![CQTSOG - Kylen recruits diverse allies_ Callista and Faerios in the Forest of Dreams, Andur and Borun in the Dwarven Forge, and Silistra in the Thieves’ Market](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/19547462-4059-4f2f-af6d-5e203abfce8c)
 
 ### Chapter 6: Forming the Fellowship
 
@@ -293,6 +313,9 @@ They sneaked past the sentinel and recovered the shard from a moss-covered altar
 
 With the first objective complete, the party leveled up and gained new abilities thanks to Crypto Quest's robust character progression system. Kylen distributed gold, gear, and crafting materials as rewards for a job well done. But greater challenges lay ahead in Ioria's volcanic badlands...
 
+
+![CQTSOG - The heroes navigate the volcanic landscape of Ioria, with pillars of ash and smoke darkening the sky  They move through treacherous ravines and avoid ](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/25f0bd18-7721-4c2c-ab50-6933784b164f)
+
 ### Chapter 8: Volcanic Trials of Ioria
 
 #### Section 1: Navigating the Ashlands
@@ -315,6 +338,9 @@ They returned to Agron's fortress to rest and prepare for the floating isles of 
 
 At the tavern that evening, Kylen celebrated with his friends old and new. Through this grand adventure, true fellowship had been forged. But greater challenges still awaited on the floating isles above the clouds...
 
+
+![CQTSOG - The scene depicts the ritual at the shrine with Callista performing an elven ritual  The shrine is ancient and mystical, with runic symbols glowing as](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/3d75d944-add3-4441-95dc-ff9f02a4e8bd)
+
 ### Chapter 9: The Shrouded Isle of Zephyr
 
 #### Section 1: Arrival and Puzzle
@@ -329,6 +355,9 @@ With a resounding chime, the crystals responded in kind, resonating with harmoni
 
 "The way is open. Onward lies our destiny!" cried Agron, leading the charge. Our heroes ventured into the floating realm, unaware of the perils that awaited within its floating heart...
 
+
+![CQTSOG - In the winding passageway of Zephyr, the heroes are attacked by flesh-eating Banshees  Agron fights at the forefront with his mighty sword, while Call](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/99ffcdad-2187-42b9-9f78-d0a59e884690)
+
 #### Section 2: Battle with the Banshees
 
 The passageway twisted and turned amid surreal panoramas. Suddenly, a leathery fluttering filled the air. Dozens of flesh-eating Banshees swooped from the mist, wailing their dreadful song! Our comrades readied weapons and magic, engaging the ghastly horde.
@@ -342,6 +371,9 @@ Seizing the opportunity, Silistra used her knowledge of ancient elven magic to c
 With the tide of battle turning in their favor, Agron led the final charge. His sword blazing with righteous fury, he struck down the Banshee Queen, shattering her spectral form and dispelling the rest of the horde. The air grew still once more, the echoes of battle fading into the mist.
 
 Exhausted but victorious, our heroes caught their breath, their bond strengthened by the trials they'd overcome. With renewed determination, they pressed onward through the winding passageway, ready to face whatever challenges awaited them in the heart of the Shrouded Isle of Zephyr.
+
+
+![CQTSOG - The heroes enter the Inner Sanctum of Zephyr, a surreal landscape with crystalline trees and floating islands  They face elemental guardians in a gran](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/cb6549a3-8a04-4450-8f6a-18587031a5b1)
 
 ### Chapter 10: Heart of the Shrouded Isle
 
@@ -386,6 +418,9 @@ Agron gathered them in his war room. “The time has come,” he said, his voice
 Kylen looked around at his companions. “We’ve come this far together,” he said. “We will see this through to the end. For Cryptonia.”
 
 The final preparations were made, and with the dawn, they would set out for Genesis’s stronghold, ready to face whatever challenges awaited them.
+
+
+![CQTSOG - The final confrontation against Genesis  The heroes infiltrate the heavily fortified base, sneaking past defenses and disabling security systems  Insi](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/bb42b687-7023-43df-8cf6-f24d4b92bdcd)
 
 ### Chapter 11: Genesis’s Stronghold
 
