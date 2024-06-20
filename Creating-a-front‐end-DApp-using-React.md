@@ -1,6 +1,6 @@
-## **Creating a Front-end DApp**
+## **Creating a Front-end DApp for CryptoQuest**
 
-Creating a front-end DApp using React to interact with all 21 smart contracts in this project is a crucial step. Here’s a step-by-step guide:
+Creating a front-end DApp using React to interact with all 21 smart contracts in this project is a crucial step. Here’s a step-by-step guide, updated to match the current file structure.
 
 ### **Setting Up Your Development Environment**
 
@@ -35,13 +35,31 @@ import CryptoQuestTheShardsOfGenesisMMPORPG from './CryptoQuestTheShardsOfGenesi
 import CryptoQuestTheShardsOfGenesisToken from './CryptoQuestTheShardsOfGenesisToken.json';
 import CryptoQuestSwap from './CryptoQuestSwap.json';
 
+// Add all 21 contracts here
+import CryptoQuestShardsOfGenesisFarming from './CryptoQuestShardsOfGenesisFarming.json';
+import CryptoQuestTheShardsOfGenesis1155 from './CryptoQuestTheShardsOfGenesis1155.json';
+import CryptoQuestTheShardsOfGenesisBookNFT from './CryptoQuestTheShardsOfGenesisBookNFT.json';
+// ... add other contracts similarly
+
 export const CryptoQuestTheShardsOfGenesisMMPORPG_ABI = CryptoQuestTheShardsOfGenesisMMPORPG.abi;
 export const CryptoQuestTheShardsOfGenesisToken_ABI = CryptoQuestTheShardsOfGenesisToken.abi;
 export const CryptoQuestSwap_ABI = CryptoQuestSwap.abi;
 
+// Add ABIs for all 21 contracts
+export const CryptoQuestShardsOfGenesisFarming_ABI = CryptoQuestShardsOfGenesisFarming.abi;
+export const CryptoQuestTheShardsOfGenesis1155_ABI = CryptoQuestTheShardsOfGenesis1155.abi;
+export const CryptoQuestTheShardsOfGenesisBookNFT_ABI = CryptoQuestTheShardsOfGenesisBookNFT.abi;
+// ... add other ABIs similarly
+
 export const CryptoQuestTheShardsOfGenesisMMPORPG_ADDRESS = "your_contract_address_here";
 export const CryptoQuestTheShardsOfGenesisToken_ADDRESS = "your_contract_address_here";
 export const CryptoQuestSwap_ADDRESS = "your_contract_address_here";
+
+// Add addresses for all 21 contracts
+export const CryptoQuestShardsOfGenesisFarming_ADDRESS = "your_contract_address_here";
+export const CryptoQuestTheShardsOfGenesis1155_ADDRESS = "your_contract_address_here";
+export const CryptoQuestTheShardsOfGenesisBookNFT_ADDRESS = "your_contract_address_here";
+// ... add other addresses similarly
 ```
 
 ### **Set Up Web3Modal for Wallet Connection**
@@ -141,10 +159,16 @@ import {
     CryptoQuestTheShardsOfGenesisMMPORPG_ADDRESS,
     CryptoQuestTheShardsOfGenesisToken_ADDRESS,
     CryptoQuestSwap_ADDRESS,
+    // Import all contract ABIs and addresses
+    CryptoQuestShardsOfGenesisFarming_ABI,
+    CryptoQuestShardsOfGenesisFarming_ADDRESS,
+    // ... add other imports similarly
 } from '../contracts';
 
 export const getContract = (abi, address, library) => {
     const signer = library.getSigner();
+
+
     return new ethers.Contract(address, abi, signer);
 };
 
@@ -159,6 +183,12 @@ export const getCryptoQuestTheShardsOfGenesisTokenContract = (library) => {
 export const getCryptoQuestSwapContract = (library) => {
     return getContract(CryptoQuestSwap_ABI, CryptoQuestSwap_ADDRESS, library);
 };
+
+// Add functions to get other contracts similarly
+export const getCryptoQuestShardsOfGenesisFarmingContract = (library) => {
+    return getContract(CryptoQuestShardsOfGenesisFarming_ABI, CryptoQuestShardsOfGenesisFarming_ADDRESS, library);
+};
+// ... add other functions similarly
 ```
 
 ### **Create UI Components**
@@ -235,6 +265,100 @@ export default App;
 
 ### **Run Your DApp**
 
+### Makefile
+
+```makefile
+# Variables
+APP_NAME = cqtsog-mmorpg
+NPM = npm
+NODE_ENV = development
+IPFS = ipfs
+CURL = curl
+INFURA_API = https://ipfs.infura.io:5001/api/v0
+
+# Commands
+install:
+	@echo "Installing dependencies..."
+	@$(NPM) install
+
+start:
+	@echo "Starting the development server..."
+	@$(NPM) run dev
+
+build:
+	@echo "Building the project..."
+	@$(NPM) run build
+
+test:
+	@echo "Running tests..."
+	@$(NPM) test
+
+lint:
+	@echo "Linting the code..."
+	@$(NPM) run lint
+
+format:
+	@echo "Formatting the code..."
+	@$(NPM) run format
+
+clean:
+	@echo "Cleaning the project..."
+	@rm -rf node_modules
+	@rm -rf dist
+
+setup:
+	@echo "Setting up the development environment..."
+	@$(NPM) install
+
+# IPFS-related commands
+ipfs-init:
+	@echo "Initializing IPFS..."
+	@$(IPFS) init
+
+ipfs-start:
+	@echo "Starting IPFS daemon..."
+	@$(IPFS) daemon
+
+ipfs-add:
+	@echo "Adding file to IPFS..."
+	@if [ -z "$(FILE)" ]; then echo "Error: FILE variable is not set"; exit 1; fi
+	@$(IPFS) add $(FILE)
+
+ipfs-pin:
+	@echo "Pinning file to IPFS..."
+	@if [ -z "$(CID)" ]; then echo "Error: CID variable is not set"; exit 1; fi
+	@$(IPFS) pin add $(CID)
+
+infura-add:
+	@echo "Uploading file to Infura IPFS..."
+	@if [ -z "$(FILE)" ]; then echo "Error: FILE variable is not set"; exit 1; fi
+	@$(CURL) -X POST -F file=@$(FILE) "$(INFURA_API)/add"
+
+infura-pin:
+	@echo "Pinning file on Infura IPFS..."
+	@if [ -z "$(CID)" ]; then echo "Error: CID variable is not set"; exit 1; fi
+	@$(CURL) -X POST "$(INFURA_API)/pin/add?arg=$(CID)"
+
+# Default target
+.PHONY: install start build test lint format clean setup ipfs-init ipfs-start ipfs-add ipfs-pin infura-add infura-pin
+
+# Instructions
+# Use `make install` to install dependencies
+# Use `make start` to start the development server
+# Use `make build` to build the project
+# Use `make test` to run tests
+# Use `make lint` to lint the code
+# Use `make format` to format the code
+# Use `make clean` to clean the project
+# Use `make setup` to set up the development environment
+# Use `make ipfs-init` to initialize IPFS
+# Use `make ipfs-start` to start the IPFS daemon
+# Use `make ipfs-add FILE=<file-path>` to add a file to IPFS
+# Use `make ipfs-pin CID=<cid>` to pin a file on IPFS
+# Use `make infura-add FILE=<file-path>` to upload a file to Infura IPFS
+# Use `make infura-pin CID=<cid>` to pin a file on Infura IPFS
+```
+
 Start your React app:
 
 ```bash
@@ -285,4 +409,32 @@ npm start
     make setup
     ```
 
----
+9. **Initialize IPFS**:
+    ```bash
+    make ipfs-init
+    ```
+
+10. **Start the IPFS Daemon**:
+    ```bash
+    make ipfs-start
+    ```
+
+11. **Add a File to IPFS**:
+    ```bash
+    make ipfs-add FILE=<file-path>
+    ```
+
+12. **Pin a File on IPFS**:
+    ```bash
+    make ipfs-pin CID=<cid>
+    ```
+
+13. **Upload a File to Infura IPFS**:
+    ```bash
+    make infura-add FILE=<file-path>
+    ```
+
+14. **Pin a File on Infura IPFS**:
+    ```bash
+    make infura-pin CID=<cid>
+    ```
