@@ -64,9 +64,7 @@ export const CryptoQuestTheShardsOfGenesisBookNFT_ADDRESS = "0x545Ace061A1b64B14
 export const CryptoQuestTheShardsOfGenesisCollectionNFTs_ADDRESS = "0x5ce6de14eaa1906163c5de4e57302fee8f5d2812";
 export const CryptoQuestTheShardsOfGenesisDAO_ADDRESS = "0x7c3dddd47c29d213458abf9eb23fe50d95fa5205";
 export const CryptoQuestTheShardsOfGenesisMarketplace_ADDRESS = "0xef805704fd13b0122477211895e418cb9c22e103";
-export const CryptoQuestTheShardsOfGenesisStaking_ADDRESS = "0x7ffc728c30192bf6f2f144
-
-8e395a8c9f751bc039";
+export const CryptoQuestTheShardsOfGenesisStaking_ADDRESS = "0x7ffc728c30192bf6f2f1448e395a8c9f751bc039";
 export const CryptoQuestTheShardsOfGenesisWallet_ADDRESS = "0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd";
 ```
 
@@ -194,7 +192,9 @@ export const getCryptoQuestTheShardsOfGenesisMMPORPGContract = (library) => {
     return getContract(CryptoQuestTheShardsOfGenesisMMPORPG_ABI, CryptoQuestTheShardsOfGenesisMMPORPG_ADDRESS, library);
 };
 
-export const getCryptoQuestTheShardsOfGenesisTokenContract = (library) => {
+export const getCryptoQuestThe
+
+ShardsOfGenesisTokenContract = (library) => {
     return getContract(CryptoQuestTheShardsOfGenesisToken_ABI, CryptoQuestTheShardsOfGenesisToken_ADDRESS, library);
 };
 
@@ -364,9 +364,7 @@ npm start
     make ipfs-init
     ```
 
-10
-
-. **Start the IPFS Daemon**:
+10. **Start the IPFS Daemon**:
     ```bash
     make ipfs-start
     ```
@@ -390,3 +388,92 @@ npm start
     ```bash
     make infura-pin CID=<cid>
     ```
+
+---
+
+### **Contract Information**
+
+| **Contract Name**                                | **Address**                                | **Network** | **Tags**  | **Visibility** | **Verification** |
+|--------------------------------------------------|--------------------------------------------|-------------|-----------|----------------|------------------|
+| CryptoQuestTheShardsOfGenesisToken               | 0xb30837f54924b88294f524d3e13667396d3f3c8a | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy (CQT)                               | 0xb30837f54924b88294f524d3e13667396d3f3c8a | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisNFT                 | 0xc641573148e62d88a2374ffe97391f849cea8ff5 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0xc641573148e62d88a2374ffe97391f849cea8ff5 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisCollectionNFT       | 0x5ce6de14eaa1906163c5de4e57302fee8f5d2812 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0x5ce6de14eaa1906163c5de4e57302fee8f5d2812 | Polygon     | Visible   | Public         | Verified         |
+| TimelockControllerUpgradeable                    | 0x2b5949f0540884c67c1f169b9f535571656e6695 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisDAO                 | 0x7c3dddd47c29d213458abf9eb23fe50d95fa5205 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0x7c3dddd47c29d213458abf9eb23fe50d95fa5205 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisMarketplace         | 0xef805704fd13b0122477211895e418cb9c22e103 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0xef805704fd13b0122477211895e418cb9c22e103 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisStaking             | 0x7ffc728c30192bf6f2f1448e395a8c9f751bc039 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0x7ffc728c30192bf6f2f1448e395a8c9f751bc039 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisFarming             | 0x822475be2d1b53680ceb3da287a7c608fed591a4 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0x822475be2d1b53680ceb3da287a7c608fed591a4 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisMMORPG              | 0x251ace49f2b106e0746702986e879e404a76f290 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0x251ace49f2b106e074670298
+
+6e879e404a76f290 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisWallet              | 0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestSwap                                  | 0x7132367941b5f058dc68cee2dbcd356fbaa7d5b4 | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0x7132367941b5f058dc68cee2dbcd356fbaa7d5b4 | Polygon     | Visible   | Public         | Verified         |
+| CryptoQuestTheShardsOfGenesisBookNFT             | 0x545Ace061A1b64B14641B50CfE317017b01A667b | Polygon     | Visible   | Public         | Verified         |
+| ERC1967Proxy                                     | 0x6b07aD60b1d448D0e1cE9dCB24A85B3ab18b9b1E | Polygon     | Visible   | Public         | Verified         |
+```
+
+---
+
+### **Assets Management**
+
+1. **Place the Game Logo in the Public Folder**
+2. **Place the Token Logo in the Asset Folder**
+3. **Convert PNG Images to SVG**
+
+### Step 1: Place the Game Logo in the Public Folder
+
+Move the game logo (`CQTSOG-Logo.png`) to the public folder:
+
+```bash
+# Move the game logo to the public folder
+mv /mnt/data/CQTSOG-Logo.png public/CQTSOG-Logo.png
+```
+
+### Step 2: Place the Token Logo in the Asset Folder
+
+Move the token logo (`CQTSOG-Token-Logo.png`) to the asset folder:
+
+```bash
+# Move the token logo to the asset folder
+mv /mnt/data/CQTSOG-Token-Logo.png src/assets/CQTSOG-Token-Logo.png
+```
+
+### Step 3: Convert PNG Images to SVG
+
+To convert these PNG images to SVG format, you can use online tools like [Online Convert](https://image.online-convert.com/convert-to-svg) or use Inkscape on your local machine.
+
+#### Using Inkscape (on your local machine):
+
+1. **Install Inkscape:** Download and install Inkscape from [here](https://inkscape.org/release/inkscape-1.0.2/).
+2. **Convert the PNG images to SVG:**
+   ```bash
+   # Convert the game logo
+   inkscape public/CQTSOG-Logo.png --export-plain-svg=public/CQTSOG-Logo.svg
+   
+   # Convert the token logo
+   inkscape src/assets/CQTSOG-Token-Logo.png --export-plain-svg=src/assets/CQTSOG-Token-Logo.svg
+   ```
+
+After conversion, ensure the SVG files are correctly placed in the `public` and `src/assets` directories. The updated structure should look like this:
+
+```
+public/
+├── CQTSOG-Logo.png
+├── CQTSOG-Logo.svg
+
+src/assets/
+├── CQTSOG-Token-Logo.png
+├── CQTSOG-Token-Logo.svg
+```
+
+You can then reference these SVG files in your React project as needed.
