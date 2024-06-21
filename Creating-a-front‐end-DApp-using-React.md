@@ -1,6 +1,6 @@
 ## **Creating a Front-end DApp for CryptoQuest**
 
-Creating a front-end DApp using React to interact with all 21 smart contracts in this project is a crucial step. Here’s a step-by-step guide, updated to match the current file structure.
+Creating a front-end DApp using React to interact with all 23 smart contracts in this project is a crucial step. Here’s a step-by-step guide, updated to match the current file structure.
 
 ### **Setting Up Your Development Environment**
 
@@ -34,32 +34,40 @@ In `src/contracts/index.js`:
 import CryptoQuestTheShardsOfGenesisMMPORPG from './CryptoQuestTheShardsOfGenesisMMPORPG.json';
 import CryptoQuestTheShardsOfGenesisToken from './CryptoQuestTheShardsOfGenesisToken.json';
 import CryptoQuestSwap from './CryptoQuestSwap.json';
-
-// Add all 21 contracts here
 import CryptoQuestShardsOfGenesisFarming from './CryptoQuestShardsOfGenesisFarming.json';
 import CryptoQuestTheShardsOfGenesis1155 from './CryptoQuestTheShardsOfGenesis1155.json';
 import CryptoQuestTheShardsOfGenesisBookNFT from './CryptoQuestTheShardsOfGenesisBookNFT.json';
-// ... add other contracts similarly
+import CryptoQuestTheShardsOfGenesisCollectionNFTs from './CryptoQuestTheShardsOfGenesisCollectionNFTs.json';
+import CryptoQuestTheShardsOfGenesisDAO from './CryptoQuestTheShardsOfGenesisDAO.json';
+import CryptoQuestTheShardsOfGenesisMarketplace from './CryptoQuestTheShardsOfGenesisMarketplace.json';
+import CryptoQuestTheShardsOfGenesisStaking from './CryptoQuestTheShardsOfGenesisStaking.json';
+import CryptoQuestTheShardsOfGenesisWallet from './CryptoQuestTheShardsOfGenesisWallet.json';
 
 export const CryptoQuestTheShardsOfGenesisMMPORPG_ABI = CryptoQuestTheShardsOfGenesisMMPORPG.abi;
 export const CryptoQuestTheShardsOfGenesisToken_ABI = CryptoQuestTheShardsOfGenesisToken.abi;
 export const CryptoQuestSwap_ABI = CryptoQuestSwap.abi;
-
-// Add ABIs for all 21 contracts
 export const CryptoQuestShardsOfGenesisFarming_ABI = CryptoQuestShardsOfGenesisFarming.abi;
 export const CryptoQuestTheShardsOfGenesis1155_ABI = CryptoQuestTheShardsOfGenesis1155.abi;
 export const CryptoQuestTheShardsOfGenesisBookNFT_ABI = CryptoQuestTheShardsOfGenesisBookNFT.abi;
-// ... add other ABIs similarly
+export const CryptoQuestTheShardsOfGenesisCollectionNFTs_ABI = CryptoQuestTheShardsOfGenesisCollectionNFTs.abi;
+export const CryptoQuestTheShardsOfGenesisDAO_ABI = CryptoQuestTheShardsOfGenesisDAO.abi;
+export const CryptoQuestTheShardsOfGenesisMarketplace_ABI = CryptoQuestTheShardsOfGenesisMarketplace.abi;
+export const CryptoQuestTheShardsOfGenesisStaking_ABI = CryptoQuestTheShardsOfGenesisStaking.abi;
+export const CryptoQuestTheShardsOfGenesisWallet_ABI = CryptoQuestTheShardsOfGenesisWallet.abi;
 
-export const CryptoQuestTheShardsOfGenesisMMPORPG_ADDRESS = "your_contract_address_here";
-export const CryptoQuestTheShardsOfGenesisToken_ADDRESS = "your_contract_address_here";
-export const CryptoQuestSwap_ADDRESS = "your_contract_address_here";
+export const CryptoQuestTheShardsOfGenesisMMPORPG_ADDRESS = "0x251ace49f2b106e0746702986e879e404a76f290";
+export const CryptoQuestTheShardsOfGenesisToken_ADDRESS = "0xb30837f54924b88294f524d3e13667396d3f3c8a";
+export const CryptoQuestSwap_ADDRESS = "0x7132367941b5f058dc68cee2dbcd356fbaa7d5b4";
+export const CryptoQuestShardsOfGenesisFarming_ADDRESS = "0x822475be2d1b53680ceb3da287a7c608fed591a4";
+export const CryptoQuestTheShardsOfGenesis1155_ADDRESS = "0x5ce6de14eaa1906163c5de4e57302fee8f5d2812";
+export const CryptoQuestTheShardsOfGenesisBookNFT_ADDRESS = "0x545Ace061A1b64B14641B50CfE317017b01A667b";
+export const CryptoQuestTheShardsOfGenesisCollectionNFTs_ADDRESS = "0x5ce6de14eaa1906163c5de4e57302fee8f5d2812";
+export const CryptoQuestTheShardsOfGenesisDAO_ADDRESS = "0x7c3dddd47c29d213458abf9eb23fe50d95fa5205";
+export const CryptoQuestTheShardsOfGenesisMarketplace_ADDRESS = "0xef805704fd13b0122477211895e418cb9c22e103";
+export const CryptoQuestTheShardsOfGenesisStaking_ADDRESS = "0x7ffc728c30192bf6f2f144
 
-// Add addresses for all 21 contracts
-export const CryptoQuestShardsOfGenesisFarming_ADDRESS = "your_contract_address_here";
-export const CryptoQuestTheShardsOfGenesis1155_ADDRESS = "your_contract_address_here";
-export const CryptoQuestTheShardsOfGenesisBookNFT_ADDRESS = "your_contract_address_here";
-// ... add other addresses similarly
+8e395a8c9f751bc039";
+export const CryptoQuestTheShardsOfGenesisWallet_ADDRESS = "0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd";
 ```
 
 ### **Set Up Web3Modal for Wallet Connection**
@@ -159,16 +167,26 @@ import {
     CryptoQuestTheShardsOfGenesisMMPORPG_ADDRESS,
     CryptoQuestTheShardsOfGenesisToken_ADDRESS,
     CryptoQuestSwap_ADDRESS,
-    // Import all contract ABIs and addresses
     CryptoQuestShardsOfGenesisFarming_ABI,
     CryptoQuestShardsOfGenesisFarming_ADDRESS,
-    // ... add other imports similarly
+    CryptoQuestTheShardsOfGenesis1155_ABI,
+    CryptoQuestTheShardsOfGenesis1155_ADDRESS,
+    CryptoQuestTheShardsOfGenesisBookNFT_ABI,
+    CryptoQuestTheShardsOfGenesisBookNFT_ADDRESS,
+    CryptoQuestTheShardsOfGenesisCollectionNFTs_ABI,
+    CryptoQuestTheShardsOfGenesisCollectionNFTs_ADDRESS,
+    CryptoQuestTheShardsOfGenesisDAO_ABI,
+    CryptoQuestTheShardsOfGenesisDAO_ADDRESS,
+    CryptoQuestTheShardsOfGenesisMarketplace_ABI,
+    CryptoQuestTheShardsOfGenesisMarketplace_ADDRESS,
+    CryptoQuestTheShardsOfGenesisStaking_ABI,
+    CryptoQuestTheShardsOfGenesisStaking_ADDRESS,
+    CryptoQuestTheShardsOfGenesisWallet_ABI,
+    CryptoQuestTheShardsOfGenesisWallet_ADDRESS,
 } from '../contracts';
 
 export const getContract = (abi, address, library) => {
     const signer = library.getSigner();
-
-
     return new ethers.Contract(address, abi, signer);
 };
 
@@ -184,11 +202,37 @@ export const getCryptoQuestSwapContract = (library) => {
     return getContract(CryptoQuestSwap_ABI, CryptoQuestSwap_ADDRESS, library);
 };
 
-// Add functions to get other contracts similarly
 export const getCryptoQuestShardsOfGenesisFarmingContract = (library) => {
     return getContract(CryptoQuestShardsOfGenesisFarming_ABI, CryptoQuestShardsOfGenesisFarming_ADDRESS, library);
 };
-// ... add other functions similarly
+
+export const getCryptoQuestTheShardsOfGenesis1155Contract = (library) => {
+    return getContract(CryptoQuestTheShardsOfGenesis1155_ABI, CryptoQuestTheShardsOfGenesis1155_ADDRESS, library);
+};
+
+export const getCryptoQuestTheShardsOfGenesisBookNFTContract = (library) => {
+    return getContract(CryptoQuestTheShardsOfGenesisBookNFT_ABI, CryptoQuestTheShardsOfGenesisBookNFT_ADDRESS, library);
+};
+
+export const getCryptoQuestTheShardsOfGenesisCollectionNFTsContract = (library) => {
+    return getContract(CryptoQuestTheShardsOfGenesisCollectionNFTs_ABI, CryptoQuestTheShardsOfGenesisCollectionNFTs_ADDRESS, library);
+};
+
+export const getCryptoQuestTheShardsOfGenesisDAOContract = (library) => {
+    return getContract(CryptoQuestTheShardsOfGenesisDAO_ABI, CryptoQuestTheShardsOfGenesisDAO_ADDRESS, library);
+};
+
+export const getCryptoQuestTheShardsOfGenesisMarketplaceContract = (library) => {
+    return getContract(CryptoQuestTheShardsOfGenesisMarketplace_ABI, CryptoQuestTheShardsOfGenesisMarketplace_ADDRESS, library);
+};
+
+export const getCryptoQuestTheShardsOfGenesisStakingContract = (library) => {
+    return getContract(CryptoQuestTheShardsOfGenesisStaking_ABI, CryptoQuestTheShardsOfGenesisStaking_ADDRESS, library);
+};
+
+export const getCryptoQuestTheShardsOfGenesisWalletContract = (library) => {
+    return getContract(CryptoQuestTheShardsOfGenesisWallet_ABI, CryptoQuestTheShardsOfGenesisWallet_ADDRESS, library);
+};
 ```
 
 ### **Create UI Components**
@@ -265,100 +309,6 @@ export default App;
 
 ### **Run Your DApp**
 
-### Makefile
-
-```makefile
-# Variables
-APP_NAME = cqtsog-mmorpg
-NPM = npm
-NODE_ENV = development
-IPFS = ipfs
-CURL = curl
-INFURA_API = https://ipfs.infura.io:5001/api/v0
-
-# Commands
-install:
-	@echo "Installing dependencies..."
-	@$(NPM) install
-
-start:
-	@echo "Starting the development server..."
-	@$(NPM) run dev
-
-build:
-	@echo "Building the project..."
-	@$(NPM) run build
-
-test:
-	@echo "Running tests..."
-	@$(NPM) test
-
-lint:
-	@echo "Linting the code..."
-	@$(NPM) run lint
-
-format:
-	@echo "Formatting the code..."
-	@$(NPM) run format
-
-clean:
-	@echo "Cleaning the project..."
-	@rm -rf node_modules
-	@rm -rf dist
-
-setup:
-	@echo "Setting up the development environment..."
-	@$(NPM) install
-
-# IPFS-related commands
-ipfs-init:
-	@echo "Initializing IPFS..."
-	@$(IPFS) init
-
-ipfs-start:
-	@echo "Starting IPFS daemon..."
-	@$(IPFS) daemon
-
-ipfs-add:
-	@echo "Adding file to IPFS..."
-	@if [ -z "$(FILE)" ]; then echo "Error: FILE variable is not set"; exit 1; fi
-	@$(IPFS) add $(FILE)
-
-ipfs-pin:
-	@echo "Pinning file to IPFS..."
-	@if [ -z "$(CID)" ]; then echo "Error: CID variable is not set"; exit 1; fi
-	@$(IPFS) pin add $(CID)
-
-infura-add:
-	@echo "Uploading file to Infura IPFS..."
-	@if [ -z "$(FILE)" ]; then echo "Error: FILE variable is not set"; exit 1; fi
-	@$(CURL) -X POST -F file=@$(FILE) "$(INFURA_API)/add"
-
-infura-pin:
-	@echo "Pinning file on Infura IPFS..."
-	@if [ -z "$(CID)" ]; then echo "Error: CID variable is not set"; exit 1; fi
-	@$(CURL) -X POST "$(INFURA_API)/pin/add?arg=$(CID)"
-
-# Default target
-.PHONY: install start build test lint format clean setup ipfs-init ipfs-start ipfs-add ipfs-pin infura-add infura-pin
-
-# Instructions
-# Use `make install` to install dependencies
-# Use `make start` to start the development server
-# Use `make build` to build the project
-# Use `make test` to run tests
-# Use `make lint` to lint the code
-# Use `make format` to format the code
-# Use `make clean` to clean the project
-# Use `make setup` to set up the development environment
-# Use `make ipfs-init` to initialize IPFS
-# Use `make ipfs-start` to start the IPFS daemon
-# Use `make ipfs-add FILE=<file-path>` to add a file to IPFS
-# Use `make ipfs-pin CID=<cid>` to pin a file on IPFS
-# Use `make infura-add FILE=<file-path>` to upload a file to Infura IPFS
-# Use `make infura-pin CID=<cid>` to pin a file on Infura IPFS
-```
-
 Start your React app:
 
 ```bash
@@ -414,7 +364,9 @@ npm start
     make ipfs-init
     ```
 
-10. **Start the IPFS Daemon**:
+10
+
+. **Start the IPFS Daemon**:
     ```bash
     make ipfs-start
     ```
