@@ -1,189 +1,271 @@
-### Step 1: Register as a Developer
+### Developing *CryptoQuest: The Shards of Genesis* for PS5
 
-First, you need to apply to become a registered developer with Sony to access PS5 development kits and SDKs.
+This guide provides advanced code snippets and configurations for developing *CryptoQuest: The Shards of Genesis* on PS5 using both Unity and Unreal Engine 5. The examples focus on platform-specific optimizations, input management, and integrating advanced features such as haptic feedback and adaptive triggers for the DualSense controller.
 
-### Step 2: Set Up Your Project
+### Unity
 
-#### Unity
+#### 1. **Platform Configuration for PS5**
 
-1. **Create a new Unity Project**: Ensure you select the Universal Render Pipeline (URP) or the High Definition Render Pipeline (HDRP) for better graphics.
-2. **Add PS5 Build Support**: Install the PS5 build support in Unity Hub.
-
-```bash
-# Add PS5 build support via Unity Hub (command-line example, adjust as per your environment)
-unityhub --modules unityeditor install "version" --module=ps5
-```
-
-#### Unreal Engine
-
-1. **Create a new Unreal Project**: Choose the appropriate settings for your game type (e.g., Third Person, First Person).
-2. **Add PS5 Platform**: Use the platform settings in Unreal Engine to add support for PS5.
-
-### Step 3: Backend Development
-
-Since PS5 does not natively support blockchain technology, you need a backend server to handle blockchain interactions.
-
-#### Example: Setting Up a Backend with Node.js and Express
-
-```javascript
-// server.js
-const express = require('express');
-const ethers = require('ethers');
-const cors = require('cors');
-
-const app = express();
-app.use(cors());
-app.use(express.json());
-
-const provider = new ethers.providers.JsonRpcProvider("https://polygon-rpc.com");
-const privateKey = "YOUR_PRIVATE_KEY";
-const wallet = new ethers.Wallet(privateKey, provider);
-
-const contractAddress = "0xYourContractAddress";
-const contractABI = require('./contractABI.json');
-
-const contract = new ethers.Contract(contractAddress, contractABI, wallet);
-
-app.post('/mint-nft', async (req, res) => {
-    try {
-        const { to, tokenId, metadataUri } = req.body;
-        const tx = await contract.mintNFT(to, tokenId, metadataUri);
-        await tx.wait();
-        res.status(200).send({ message: 'NFT Minted Successfully' });
-    } catch (error) {
-        res.status(500).send({ error: error.message });
-    }
-});
-
-app.listen(3000, () => {
-    console.log('Server running on port 3000');
-});
-```
-
-### Step 4: Integrate Blockchain with Game Logic
-
-#### Unity
-
-1. **Install Unity Web Request**: Use UnityWebRequest to interact with your backend.
+First, set up your Unity project for PS5:
 
 ```csharp
-using System.Collections;
 using UnityEngine;
-using UnityEngine.Networking;
+using UnityEngine.PS5;
 
-public class BlockchainManager : MonoBehaviour
+public class PlatformSetup : MonoBehaviour
 {
-    private string baseUrl = "http://localhost:3000";
-
-    public IEnumerator MintNFT(string to, int tokenId, string metadataUri)
+    void Start()
     {
-        string url = baseUrl + "/mint-nft";
-        MintNFTRequest request = new MintNFTRequest { to = to, tokenId = tokenId, metadataUri = metadataUri };
-        string json = JsonUtility.ToJson(request);
+        #if UNITY_PS5
+        Debug.Log("Running on PS5");
+        SetupPS5Features();
+        #endif
+    }
 
-        using (UnityWebRequest www = UnityWebRequest.Post(url, json))
+    void SetupPS5Features()
+    {
+        // Initialize PS5 specific features here
+        PS5Initialization.Init();
+    }
+}
+```
+
+#### 2. **Input Management with DualSense**
+
+Using Unity's Input System package, manage DualSense controller inputs and utilize its advanced features:
+
+```csharp
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.PS5.Input;
+
+public class PlayerController : MonoBehaviour
+{
+    private DualSenseGamepadHID dualSenseGamepad;
+
+    void Start()
+    {
+        dualSenseGamepad = (DualSenseGamepadHID)Gamepad.current;
+        if (dualSenseGamepad != null)
         {
-            www.uploadHandler = new UploadHandlerRaw(System.Text.Encoding.UTF8.GetBytes(json));
-            www.downloadHandler = new DownloadHandlerBuffer();
-            www.SetRequestHeader("Content-Type", "application/json");
+            // Set up adaptive triggers and haptic feedback
+            dualSenseGamepad.SetMotorSpeeds(0.5f, 0.5f);
+            dualSenseGamepad.SetTriggerEffect(TriggerType.LeftTrigger, TriggerEffectMode.Resistance, 0.2f, 0.8f);
+        }
+    }
 
-            yield return www.SendWebRequest();
+    void Update()
+    {
+        if (dualSenseGamepad == null) return;
 
-            if (www.result == UnityWebRequest.Result.ConnectionError || www.result == UnityWebRequest.Result.ProtocolError)
-            {
-                Debug.LogError(www.error);
-            }
-            else
-            {
-                Debug.Log("NFT Minted: " + www.downloadHandler.text);
-            }
+        Vector2 moveInput = dualSenseGamepad.leftStick.ReadValue();
+        Vector3 move = new Vector3(moveInput.x, 0, moveInput.y);
+        transform.Translate(move * Time.deltaTime * 5);
+
+        if (dualSenseGamepad.buttonSouth.wasPressedThisFrame)
+        {
+            Jump();
+        }
+    }
+
+    void Jump()
+    {
+        // Implement jump logic
+        Debug.Log("Jump");
+    }
+}
+```
+
+#### 3. **Advanced Graphics Optimization**
+
+Utilize PS5's advanced hardware capabilities:
+
+```csharp
+using UnityEngine;
+using UnityEngine.Rendering;
+
+public class GraphicsOptimization : MonoBehaviour
+{
+    void Start()
+    {
+        // Set up ray tracing and other advanced graphics features
+        if (SystemInfo.supportsRayTracing)
+        {
+            EnableRayTracing();
+        }
+    }
+
+    void EnableRayTracing()
+    {
+        // Enable ray tracing settings
+        var pipeline = GraphicsSettings.renderPipelineAsset as UniversalRenderPipelineAsset;
+        if (pipeline != null)
+        {
+            pipeline.supportsRayTracing = true;
+            Debug.Log("Ray Tracing enabled on PS5");
         }
     }
 }
-
-[System.Serializable]
-public class MintNFTRequest
-{
-    public string to;
-    public int tokenId;
-    public string metadataUri;
-}
 ```
 
-2. **Call the Blockchain Function**: Call the function to mint an NFT from your game logic.
+#### 4. **Blockchain Integration**
+
+Using Nethereum for blockchain interaction:
 
 ```csharp
-public class GameLogic : MonoBehaviour
-{
-    public BlockchainManager blockchainManager;
+using System;
+using System.Threading.Tasks;
+using Nethereum.Web3;
 
-    public void OnMintButtonClicked()
+public class BlockchainManager : MonoBehaviour
+{
+    private Web3 web3;
+
+    void Start()
     {
-        StartCoroutine(blockchainManager.MintNFT("0xPlayerAddress", 1, "ipfs://metadataUri"));
+        web3 = new Web3("https://polygon-rpc.com");
+        GetBalance("0xYourWalletAddress").ContinueWith(task =>
+        {
+            Debug.Log("Balance: " + task.Result);
+        });
+    }
+
+    public async Task<decimal> GetBalance(string address)
+    {
+        var balance = await web3.Eth.GetBalance.SendRequestAsync(address);
+        return Web3.Convert.FromWei(balance.Value);
     }
 }
 ```
 
-#### Unreal Engine
+### Unreal Engine 5
 
-1. **Install HTTP Module**: Use Unreal's HTTP module to interact with your backend.
+#### 1. **Platform Setup for PS5**
+
+In your project's `DefaultEngine.ini`:
+
+```ini
+[PlatformSettings]
++Platforms=PS5
+
+[PS5.Device]
+bAllowLive=false
+```
+
+#### 2. **Input Management with DualSense**
+
+Configure input settings in `DefaultInput.ini`:
+
+```ini
+[/Script/Engine.InputSettings]
++ActionMappings=(ActionName="Jump",Key=PS5_X,bShift=False,bCtrl=False,bAlt=False,bCmd=False)
++AxisMappings=(AxisName="MoveForward",Key=PS5_LeftStickY,Scale=1.000000)
++AxisMappings=(AxisName="MoveRight",Key=PS5_LeftStickX,Scale=1.000000)
+```
+
+In your character class:
 
 ```cpp
-#include "Http.h"
-#include "BlockchainManager.h"
-
-void UBlockchainManager::MintNFT(FString To, int32 TokenId, FString MetadataUri)
+void ACryptoQuestCharacter::SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent)
 {
-    TSharedPtr<FJsonObject> RequestObj = MakeShareable(new FJsonObject);
-    RequestObj->SetStringField("to", To);
-    RequestObj->SetNumberField("tokenId", TokenId);
-    RequestObj->SetStringField("metadataUri", MetadataUri);
+    Super::SetupPlayerInputComponent(PlayerInputComponent);
 
-    FString RequestBody;
-    TSharedRef<TJsonWriter<>> Writer = TJsonWriterFactory<>::Create(&RequestBody);
-    FJsonSerializer::Serialize(RequestObj.ToSharedRef(), Writer);
+    PlayerInputComponent->BindAxis("MoveForward", this, &ACryptoQuestCharacter::MoveForward);
+    PlayerInputComponent->BindAxis("MoveRight", this, &ACryptoQuestCharacter::MoveRight);
+    PlayerInputComponent->BindAction("Jump", IE_Pressed, this, &ACryptoQuestCharacter::Jump);
 
-    TSharedRef<IHttpRequest> Request = FHttpModule::Get().CreateRequest();
-    Request->SetURL("http://localhost:3000/mint-nft");
+    // Setup DualSense features
+    SetupDualSense();
+}
+
+void ACryptoQuestCharacter::SetupDualSense()
+{
+    // Enable haptic feedback and adaptive triggers
+    IDualSenseController* DualSenseController = Cast<IDualSenseController>(PlayerInputComponent->GetGamepadController());
+    if (DualSenseController)
+    {
+        DualSenseController->SetHapticFeedback(0.5f, 0.5f);
+        DualSenseController->SetAdaptiveTrigger(EAdaptiveTriggerType::Resistance, ETriggerAxis::LeftTrigger, 0.2f, 0.8f);
+    }
+}
+
+void ACryptoQuestCharacter::MoveForward(float Value)
+{
+    if (Controller && Value != 0.0f)
+    {
+        const FRotator Rotation = Controller->GetControlRotation();
+        const FRotator YawRotation(0, Rotation.Yaw, 0);
+
+        const FVector Direction = FRotationMatrix(YawRotation).GetUnitAxis(EAxis::X);
+        AddMovementInput(Direction, Value);
+    }
+}
+
+void ACryptoQuestCharacter::MoveRight(float Value)
+{
+    if (Controller && Value != 0.0f)
+    {
+        const FRotator Rotation = Controller->GetControlRotation();
+        const FRotator YawRotation(0, Rotation.Yaw, 0);
+
+        const FVector Direction = FRotationMatrix(YawRotation).GetUnitAxis(EAxis::Y);
+        AddMovementInput(Direction, Value);
+    }
+}
+
+void ACryptoQuestCharacter::Jump()
+{
+    // Implement jump logic
+    Super::Jump();
+}
+```
+
+#### 3. **Advanced Graphics Optimization**
+
+Using Unreal Engine 5's capabilities:
+
+```cpp
+void AGraphicsOptimizationManager::EnableRayTracing()
+{
+    if (GEngine->XRSystem.IsValid() && GEngine->XRSystem->GetHMDDevice()->GetHMDDeviceType() == EXRDeviceType::HMD_PS5)
+    {
+        UE_LOG(LogTemp, Log, TEXT("Enabling Ray Tracing for PS5"));
+        GEngine->Exec(nullptr, TEXT("r.RayTracing.Enable 1"));
+    }
+}
+```
+
+#### 4. **Blockchain Integration**
+
+Using Unreal's HTTP module for blockchain interaction:
+
+```cpp
+void ABlockchainManager::GetBalance(FString WalletAddress)
+{
+    FString URL = "https://polygon-rpc.com";
+    FString Payload = "{\"jsonrpc\":\"2.0\",\"method\":\"eth_getBalance\",\"params\":[\"" + WalletAddress + "\", \"latest\"],\"id\":1}";
+
+    TSharedRef<IHttpRequest, ESPMode::ThreadSafe> Request = FHttpModule::Get().CreateRequest();
+    Request->OnProcessRequestComplete().BindUObject(this, &ABlockchainManager::OnGetBalanceResponseReceived);
+    Request->SetURL(URL);
     Request->SetVerb("POST");
     Request->SetHeader("Content-Type", "application/json");
-    Request->SetContentAsString(RequestBody);
-    Request->OnProcessRequestComplete().BindUObject(this, &UBlockchainManager::OnMintNFTResponse);
+    Request->SetContentAsString(Payload);
     Request->ProcessRequest();
 }
 
-void UBlockchainManager::OnMintNFTResponse(FHttpRequestPtr Request, FHttpResponsePtr Response, bool bWasSuccessful)
+void ABlockchainManager::OnGetBalanceResponseReceived(FHttpRequestPtr Request, FHttpResponsePtr Response, bool bWasSuccessful)
 {
-    if (bWasSuccessful && Response->GetResponseCode() == 200)
+    if (bWasSuccessful)
     {
-        UE_LOG(LogTemp, Log, TEXT("NFT Minted: %s"), *Response->GetContentAsString());
+        FString ResponseString = Response->GetContentAsString();
+        UE_LOG(LogTemp, Log, TEXT("Balance Response: %s"), *ResponseString);
     }
     else
     {
-        UE_LOG(LogTemp, Error, TEXT("Error: %s"), *Response->GetContentAsString());
+        UE_LOG(LogTemp, Error, TEXT("Failed to get balance"));
     }
 }
 ```
 
-2. **Call the Blockchain Function**: Call the function to mint an NFT from your game logic.
-
-```cpp
-void AGameLogic::OnMintButtonClicked()
-{
-    BlockchainManager->MintNFT("0xPlayerAddress", 1, "ipfs://metadataUri");
-}
-```
-
-### Step 5: Testing and Optimization
-
-1. **Testing**: Rigorously test the game on PS5 hardware to ensure everything works as expected.
-2. **Optimization**: Optimize performance to meet PS5 standards.
-
-### Step 6: Submit for Approval
-
-1. **Compliance**: Ensure your game complies with Sony’s guidelines.
-2. **Submission**: Submit your game for approval through Sony’s developer portal.
-
-### Conclusion
-
-Creating "CryptoQuest: The Shards of Genesis" for PS5 involves adapting the project to work within PS5's development environment and integrating blockchain interactions via a backend server. This hybrid approach allows you to leverage blockchain technology while delivering a smooth experience on PS5.
+These advanced snippets provide a robust foundation for developing *CryptoQuest: The Shards of Genesis* on PS5 using Unity and Unreal Engine 5, ensuring optimal performance and integration with PS5's unique features.
