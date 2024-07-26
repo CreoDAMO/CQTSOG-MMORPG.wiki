@@ -1,328 +1,762 @@
-# CryptoQuest: The Shards of Genesis - White Paper
+# CryptoQuest MMORPG: The Shards of Genesis
+## WhitePaper
 
-**SEO Meta Description:** Discover CryptoQuest: The Shards of Genesis, a blockchain-based MMORPG developed with Unity and Unreal Engine 5. Learn how to leverage NFTs, smart contracts, and decentralized economies to create an immersive gaming experience.
+---
 
-## Table of Contents
+## Executive Summary
 
-- [Abstract](#abstract)
-- [Introduction](#introduction)
-- [Features](#features)
-- [Game Overview](#game-overview)
-- [Technical Architecture](#technical-architecture)
-  - [Blockchain Integration](#blockchain-integration)
-  - [Smart Contracts](#smart-contracts)
-- [Development Platforms](#development-platforms)
-  - [Unity](#unity)
-  - [Unreal Engine 5](#unreal-engine-5)
-  - [PS5](#ps5)
-- [Decentralized Economy](#decentralized-economy)
-- [Player Governance](#player-governance)
-- [Cross-Chain Interactions](#cross-chain-interactions)
-- [Installation](#installation)
-- [Creating a Front-end DApp](#creating-a-front-end-dapp)
-- [FAQs](#faqs)
-- [Conclusion](#conclusion)
-- [Contributing](#contributing)
-- [License](#license)
-- [Repository Structure](#repository-structure)
+### Project Overview
+**CryptoQuest: The Shards of Genesis (CQTSOG)** is a revolutionary blockchain-based MMORPG that integrates decentralized technology to offer players true ownership of in-game assets via NFTs. The game features an immersive world enhanced by AI and AR/VR technologies, creating a player-driven economy and unique gameplay experiences.
 
-## Abstract
+**Company:** CreoDAMO Inc.  
+**Founder & President:** Jacque Antoine DeGraff  
+**Location:** Miami, Florida  
+**Contact:** Jacquedegraff@creodamo.com  
 
-CryptoQuest: The Shards of Genesis is an innovative blockchain-based MMORPG that integrates non-fungible tokens (NFTs), smart contracts, and a decentralized economy to create a unique gaming experience. Developed using Unity and Unreal Engine 5, the game provides players with true ownership of in-game assets and governance capabilities, enhancing engagement and community involvement.
+### Vision Statement
+To create a groundbreaking MMORPG that empowers players with true ownership, fosters community-driven governance, and sets new standards in blockchain gaming.
 
-## Introduction
+### Unique Selling Proposition (USP)
+CryptoQuest stands out with its innovative integration of AI, AR/VR technologies, and decentralized governance, offering an unparalleled immersive experience and a truly player-driven economy.
 
-Welcome to **CryptoQuest: The Shards of Genesis**, an ambitious blockchain-based MMORPG where players embark on an epic journey through the realm of Cryptonia. This open-world universe leverages blockchain technology to provide true ownership of in-game assets through NFTs. CryptoQuest combines dynamic quests, player governance, and a decentralized marketplace to create a rich and immersive experience.
+---
 
-## Features
+## Company Description
 
-- **True Ownership**: In *CryptoQuest*, each in-game asset is a unique NFT.
-- **Decentralized Economy**: A decentralized marketplace for trading assets.
-- **Player Governance**: Zones governed by player-elected councils.
-- **Crafting & Enchanting**: Unique item crafting and enchanting.
-- **Quests & Adventures**: Dynamic quest system with smart contracts.
-- **Cross-Chain Interactions**: Support for multiple blockchains.
+CreoDAMO, standing for Decentralized Asset Management and Optimization, is a visionary project helmed by a dedicated solo entrepreneur. It aims to transform asset management through blockchain technology and AI.
 
-## Game Overview
+**Mission:** Pioneer the integration of blockchain technology into the gaming industry, providing players with ownership, transparency, and an engaging, interactive environment.
 
-In *CryptoQuest: The Shards of Genesis*, players explore the mythical realm of Cryptonia, uncovering secrets and battling creatures in a quest to reunify the shards of Genesis. The game offers a blend of traditional MMORPG elements with blockchain technology, providing players with real ownership and the ability to influence the game world.
+### Core Values
+- **Innovation:** Constantly pushing the boundaries of technology and gameplay.
+- **Transparency:** Ensuring fairness and clarity in all aspects of the game.
+- **Community:** Building a strong, inclusive community where players have a voice.
 
-## Technical Architecture
+# CQTSOG MMORPG 
 
-### Blockchain Integration
+### 1. **CryptoQuestTheShardsOfGenesisToken (CQT)**
 
-CryptoQuest integrates blockchain technology to manage in-game assets, create smart contracts, and facilitate a decentralized economy. The game supports multiple blockchains to enable cross-chain interactions and asset transfers.
+**Address:** ``
 
-### Smart Contracts
+**Role:** This ERC20 token serves as the primary in-game currency. Players use CQT to purchase items, pay for services, and participate in various game activities.
 
-Smart contracts play a crucial role in CryptoQuest, enabling dynamic quests, secure transactions, and governance. Key contracts include:
+**Key Functions:**
+- **Minting and Burning:** Allows the creation and destruction of tokens, controlled by the game’s economic policies.
+- **Transfers:** Standard ERC20 transfer functions for in-game transactions.
 
-- **Token Contracts**: Manage the game's currency and assets.
-- **NFT Contracts**: Ensure unique ownership of in-game items.
-- **Governance Contracts**: Facilitate player-elected councils and decision-making.
+### 2. **CryptoQuestTheShardsOfGenesisNFT**
 
-Explore the various contracts on Polygonscan and Tenderly:
+**Address:** ``
 
-- **Polygonscan**: [View Contracts](https://polygonscan.com/address/0xcc380fd8bfbdf0c020de64075b86c84c2bb0ae79)
-- **Tenderly**: [View Contracts](https://dashboard.tenderly.co/CreoDAMO/cryptoquesttheshardsofgenesismmorpg)
+**Role:** Represents unique in-game assets like characters, weapons, and other collectibles. Each NFT has unique attributes and can be traded or sold in the marketplace.
 
-## Development Platforms
+**Key Functions:**
+- **Minting and Burning:** Creates and destroys NFTs as players acquire and use them.
+- **Transfer and Approval:** Standard ERC721 functions for transferring and approving NFTs.
 
-### Unity
+### 3. ****
 
-Unity is used to develop the core gameplay mechanics and integrate blockchain features. Detailed instructions for Unity development can be found in the [CQTSOG Unity Guide](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/wiki/CQTSOG-Unity).
+**Address:** ``
 
-### Unreal Engine 5
+**Role:** This contract manages collections of NFTs, such as bundles or sets that players can collect for rewards or bonuses.
 
-Unreal Engine 5 provides advanced graphics and performance capabilities. The development process for Unreal Engine 5 includes decentralized economy integration and player governance features. More details are available in the [CQTSOG Unreal Engine 5 Guide](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/wiki/CQTSOG-UnrealEngine5).
+**Key Functions:**
+- **Minting Collections:** Allows the creation of collections of NFTs.
+- **Rewards:** Distributes rewards based on completed collections.
 
-### PS5
+### 4. **CryptoQuestTheShardsOfGenesisDAO**
 
-Developing CryptoQuest for PS5 involves leveraging the platform's hardware capabilities for an enhanced gaming experience. The dedicated PS5 guide provides detailed instructions for development and deployment. Refer to the [CQTSOG PS5 Guide](https://github.com/CreoDAMO/CQRSOG-MMORPG/wiki/CQTSOG%E2%80%90-PS5).
+**Address:** ``
 
-## Decentralized Economy
+**Role:** Manages community governance, allowing players to vote on game updates, features, and policies.
 
-CryptoQuest features a decentralized economy where players can trade in-game assets in a blockchain-powered marketplace. This system ensures transparency and security, allowing players to buy, sell, and trade items with confidence.
+**Key Functions:**
+- **Proposal Creation:** Players can create proposals for changes or new features.
+- **Voting:** Players vote on proposals, and decisions are executed based on the outcomes.
 
-## Player Governance
+### 5. **CryptoQuestTheShardsOfGenesisMarketplace**
 
-Certain zones in CryptoQuest are governed by player-elected councils, allowing players to influence game rules, events, and development. This governance model enhances player engagement and creates a dynamic game world.
+**Address:** ``
 
-## Cross-Chain Interactions
+**Role:** Facilitates the buying, selling, and trading of NFTs and other in-game assets.
 
-CryptoQuest supports cross-chain interactions, enabling players to interact with multiple blockchains and transfer assets seamlessly. This feature expands the game's ecosystem and enhances interoperability.
+**Key Functions:**
+- **Listing and Bidding:** Allows players to list items for sale and place bids.
+- **Transactions:** Handles the transfer of assets and payments between players.
 
-## Installation
+### 6. **CryptoQuestTheShardsOfGenesisStaking**
 
-To install and run *CryptoQuest* locally, follow these steps:
+**Address:** ``
 
-1. **Clone the repository**:
-    ```bash
-    git clone https://github.com/your_username/cryptoquest.git
-    cd cryptoquest
-    ```
+**Role:** Allows players to stake CQT tokens to earn rewards, including interest and exclusive in-game items.
 
-2. **Navigate to the project directory**:
-    ```bash
-    cd cryptoquest
-    ```
+**Key Functions:**
+- **Staking and Unstaking:** Players can lock up their tokens for a period to earn rewards.
+- **Reward Distribution:** Distributes staking rewards based on the amount and duration of the stake.
 
-3. **Install dependencies**:
-    ```bash
-    npm install
-    ```
+### 7. **CryptoQuestTheShardsOfGenesisFarming**
 
-4. **Run the development server**:
-    ```bash
-    npm start
-    ```
+**Address:** ``
 
-## Creating a Front-end DApp
+**Role:** Implements farming mechanics where players can earn passive income by cultivating virtual lands and resources.
 
-Creating a front-end DApp using React to interact with all 21 smart contracts in this project is a crucial step. Detailed instructions can be found in the [Creating a Front-end DApp using React Guide](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/wiki/Creating-a-front%E2%80%90end-DApp-using-React).
+**Key Functions:**
+- **Resource Management:** Players plant, grow, and harvest virtual crops.
+- **Yield Distribution:** Rewards players based on their farming productivity.
 
-## FAQs
+### 8. **CryptoQuestTheShardsOfGenesisMMORPG**
 
-- **Can I play CryptoQuest on any blockchain?**  
-  Yes, CryptoQuest supports cross-chain interactions to facilitate a broader ecosystem and cross-chain asset transfers.
+**Address:** `0x251ace49f2b106e0746702986e879e404a76f290`
 
-- **How can I contribute to the project?**  
-  See the [Contributing](#contributing) section for guidelines on how to contribute.
+**Role:** The core game contract managing player interactions, quests, and the overall game logic.
 
-- **Is there a governance system in CryptoQuest?**  
-  Yes, certain zones in the game are governed by player-elected councils that influence game rules, events, and development.
+**Key Functions:**
+- **Player Management:** Handles player creation, progress tracking, and attributes.
+- **Quest Management:** Manages quests, including assignment, progress, and rewards.
 
-## Conclusion
+### 9. **CryptoQuestTheShardsOfGenesisWallet**
 
-*CryptoQuest: The Shards of Genesis* is an innovative MMORPG that integrates blockchain technology to offer players true ownership of in-game assets. With dynamic quests, player governance, and a decentralized economy, the game provides a rich and immersive experience.
+**Address:** `0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd`
 
-## Contributing
+**Role:** Manages the storage and transfer of in-game assets securely.
 
-We welcome contributions from the community! If you'd like to contribute to CryptoQuest, please follow these guidelines:
+**Key Functions:**
+- **Multi-Signature Transactions:** Ensures secure handling of large transactions and game funds.
+- **Asset Management:** Central repository for game assets, providing security and transparency.
 
-1. Fork the repository and create your branch: `git checkout -b feature/foo`
-2. Commit your changes: `git commit -m 'Add some feature'`
-3. Push to the branch: `git push origin feature/foo`
-4. Open a pull request
+### 10. **CryptoQuestSwap**
 
-Please ensure that your contributions adhere to our [Code of Conduct](link_to_code_of_conduct).
+**Address:** `0x7132367941b5f058dc68cee2dbcd356fbaa7d5b4`
 
-## License
+**Role:** A decentralized exchange (DEX) allowing players to swap CQT tokens and NFTs.
 
-CryptoQuest: The Shards of Genesis is licensed under the [MIT License](link_to_license).
+**Key Functions:**
+- **Liquidity Management:** Manages liquidity pools for various tokens and assets.
+- **Swapping:** Facilitates the exchange of tokens and NFTs between players.
 
-## Repository Structure
+## How They Work Together
 
-The repository for **CryptoQuest: The Shards of Genesis** is organized to provide clear separation of concerns, facilitating development and management of different aspects of the project. Below is the updated directory structure with a description of each directory and file:
+1. **Economy and Transactions:**
+    - Players use CQT tokens for transactions facilitated by the **CryptoQuestTheShardsOfGenesisToken** contract.
+    - The **CryptoQuestSwap** contract enables players to exchange tokens and NFTs, providing liquidity and ease of trade.
 
-```markdown
-CryptoQuest/
-│
-├── .deps/npm/@openzeppelin/                    # OpenZeppelin dependencies
-│   └── contracts-upgradeable/
-│       ├── access/
-│       │   ├── AccessControlUpgradeable.sol
-│       │   └── OwnableUpgradeable.sol
-│       ├── governance/
-│       │   └── TimelockControllerUpgradeable.sol
-│       ├── proxy/
-│       │   └── utils/
-│       │       ├── Initializable.sol
-│       │       └── UUPSUpgradeable.sol
-│       ├── security/
-│       │   └── PausableUpgradeable.sol
-│       ├── token/
-│       │   ├── ERC1155/
-│       │   │   └── extensions/
-│       │   │       ├── ERC1155BurnableUpgradeable.sol
-│       │   │       ├── ERC1155PausableUpgradeable.sol
-│       │   │       └── ERC1155SupplyUpgradeable.sol
-│       │   ├── ERC20/
-│       │   │   └── extensions/
-│       │   │       ├── ERC20BurnableUpgradeable.sol
-│       │   │       └── ERC20PausableUpgradeable.sol
-│       │   └── ERC721/
-│       │       └── extensions/
-│       │           ├── ERC721BurnableUpgradeable.sol
-│       │           ├── ERC721EnumerableUpgradeable.sol
-│       │           ├── ERC721PausableUpgradeable.sol
-│       │           └── ERC721URIStorageUpgradeable.sol
-│       └── utils/
-│           ├── AddressUpgradeable.sol
-│           ├── Context/
- │           ├── CountersUpgradeable.sol
-│           ├── PausableUpgradeable.sol
-│           └── cryptography/
-│               ├── EIP712Upgradeable.sol
-│               └── introspection/
-│                   ├── ERC165Upgradeable.sol
-│                   └── IERC165Upgradeable.sol
-│
-├── Article/                                    # Article-related files
-│   └── ReadMe.md
-│
-├── src/                                        # Source code for the front-end application
-│   ├── apps/
-│   │   └── App.js
-│   ├── components/
-│   │   └── Game.js
-│   ├── context/
-│   │   └── Web3Context.js
-│   ├── contracts/
-│   │   └── index.js
-│   └── utils/
-│       └── web3Modal.js
-│
-├── smartcontracts/                             # Smart contracts and their artifacts
-│   ├── artifacts/
-│   │   ├── build-info/
-│   │   │   └── ... (various JSON files)
-│   │   ├── CryptoQuestShardsOfGenesisFarming.json
-│   │   ├── CryptoQuestShardsOfGenesisFarming_metadata.json
-│   │   ├── CryptoQuestSwap.json
-│   │   ├── CryptoQuestSwap_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesis1155.json
-│   │   ├── CryptoQuestTheShardsOfGenesis1155_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisBookNFT.json
-│   │   ├── CryptoQuestTheShardsOfGenesisBookNFT_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisCollectionNFTs.json
-│   │   ├── CryptoQuestTheShardsOfGenesisCollectionNFTs_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisERC721.json
-│   │   ├── CryptoQuestTheShardsOfGenesisERC721_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisMMPORPG.json
-│   │   ├── CryptoQuestTheShardsOfGenesisMMPORPG_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisMarketplace.json
-│   │   ├── CryptoQuestTheShardsOfGenesisMarketplace_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisStaking.json
-│   │   ├── CryptoQuestTheShardsOfGenesisStaking_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisToken.json
-│   │   ├── CryptoQuestTheShardsOfGenesisToken_metadata.json
-│   │   ├── CryptoQuestTheShardsOfGenesisWallet.json
-│   │   ├── CryptoQuestTheShardsOfGenesisWallet_metadata.json
-│   │   ├── CryptoQuest_TheShardsOfGenesisDAO.json
-│   │   ├── CryptoQuest_TheShardsOfGenesisDAO_metadata.json
-│   │   ├── IDAO.json
-│   │   ├── IDAO_metadata.json
-│   │   ├── IERC1155.json
-│   │   ├── IERC1155_metadata.json
-│   │   ├── IERC20.json
-│   │   ├── IERC20_metadata.json
-│   │   ├── IERC721.json
-│   │   ├── IERC721_metadata.json
-│   │   ├── IFarming.json
-│   │   ├── IFarming_metadata.json
-│   │   └── IStaking.json
-│   │       └── IStaking_metadata.json
-│   ├── CryptoQuestSwap.sol
-│   ├── CryptoQuestTheShardsOfGenesisBookNFT.sol
-│   ├── CryptoQuestTheShardsOfGenesisCollectionNFTs.sol
-│   ├── CryptoQuestTheShardsOfGenesisDAO.sol
-│   ├── CryptoQuestTheShardsOfGenesisMMORPG.sol
-│   ├── CryptoQuestTheShardsOfGenesisMarketplace.sol
-│   ├── CryptoQuestTheShardsOfGenesisNFT.sol
-│   ├── CryptoQuestTheShardsOfGenesisStaking.sol
-│   ├── CryptoQuestTheShardsOfGenesisToken.sol
-│   ├── CryptoQuestTheShardsOfGenesisWallet.sol
-│   └── CryptoQueststTheShardsOfGenesisFarming.sol
-│
-├── utils/                                      # Utility scripts and contracts
-│   ├── content loaded/
-│   ├── contracts.js
-│
-├── LICENSE                                     # License file
-├── Makefile                                    # Makefile for building and deployment scripts
-├── README.md                                   # Project documentation
-└── metadata/                                   # Metadata JSON files related to the project
-    └── CryptoQuest_Metadata.json
+2. **Asset Ownership:**
+    - NFTs representing unique items, characters, and land are managed by the **CryptoQuestTheShardsOfGenesisNFT** and **CryptoQuestTheShardsOfGenesisCollectionNFT** contracts.
+    - These assets can be traded on the **CryptoQuestTheShardsOfGenesisMarketplace**.
+
+3. **Player Interaction and Governance:**
+    - Players participate in game governance through the **CryptoQuestTheShardsOfGenesisDAO**, voting on proposals that influence game development.
+    - The **CryptoQuestTheShardsOfGenesisMMORPG** contract manages the core gameplay, including player attributes, quests, and progression.
+
+4. **Staking and Farming:**
+    - Players can stake their CQT tokens using the **CryptoQuestTheShardsOfGenesisStaking** contract to earn rewards.
+    - The **CryptoQuestTheShardsOfGenesisFarming** contract allows players to cultivate virtual lands, earning passive income from their efforts.
+
+5. **Security and Asset Management:**
+    - The **CryptoQuestTheShardsOfGenesisWallet** ensures the secure management of game assets and large transactions, providing transparency and security for the entire ecosystem.
+
+## Creating an Exciting Gaming Experience
+
+By integrating these smart contracts, **CryptoQuest: The Shards of Genesis** creates a dynamic and engaging gaming experience:
+
+- **True Ownership:** Players have full control over their in-game assets, which are represented as NFTs on the blockchain.
+- **Decentralized Economy:** The in-game marketplace and swap features ensure a vibrant, player-driven economy.
+- **Player Governance:** Through the DAO, players have a direct influence on the game’s evolution, fostering a strong community and sense of ownership.
+- **Innovative Gameplay:** The integration of staking, farming, and unique NFTs adds depth to the gameplay, offering numerous ways to engage and earn within the game world.
+- **Secure Transactions:** Robust security measures ensure that all transactions and asset management are conducted transparently and safely.
+
+This detailed contract architecture ensures that **CryptoQuest: The Shards of Genesis** offers an immersive, interactive, and secure gaming experience, leveraging the full potential of blockchain technology.
+
+## CryptoQuest MMORPG Smartcontracts
+
+1.) CryptoQuestTheShardsOfGenesisToken
+0xb30837f54924b88294f524d3e13667396d3f3c8a
+0xb30837f549...3c8a
+Polygon
+Visible
+Public
+
+ERC1967Proxy(CQT)
+0xb30837f54924b88294f524d3e13667396d3f3c8a
+CryptoQuestTheShardsOfGenesisToken
+0x94ef57abfbff1ad70bd00a921e1d2437f31c1665
+0x94ef57abfb...1665
+Polygon
+Visible
+Public
+
+2.) CryptoQuestTheShardsOfGenesisNFT
+0xc641573148e62d88a2374ffe97391f849cea8ff5
+0xc641573148...8ff5
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0xc641573148e62d88a2374ffe97391f849cea8ff5
+CryptoQuestTheShardsOfGenesisNFT
+0x74cf604c8c235eb1f520b47bf7106c46be815a30
+0x74cf604c8c...5a30
+Polygon
+Visible
+Public
+
+3.) CryptoQuestTheShardsOfGenesisCollectionNFT
+0x5ce6de14eaa1906163c5de4e57302fee8f5d2812
+0x5ce6de14ea...2812
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0x5ce6de14eaa1906163c5de4e57302fee8f5d2812
+CryptoQuestTheShardsOfGenesisCollectionNFT
+0x486f191e833a371f49f1500515997f583a2523f4
+0x486f191e83...23f4
+Polygon
+Visible
+Public
+
+4.) TimelockControllerUpgradeable
+0x2b5949f0540884c67c1f169b9f535571656e6695
+0x2b5949f054...6695
+Polygon
+Visible
+Public
+
+5.) CryptoQuestTheShardsOfGenesisDAO
+0x7c3dddd47c29d213458abf9eb23fe50d95fa5205
+0x7c3dddd47c...5205
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0x7c3dddd47c29d213458abf9eb23fe50d95fa5205
+CryptoQuestTheShardsOfGenesisDAO
+0xc44187f4eae5ddb4eda465ddedf8b9a6dfeb073c
+0xc44187f4ea...073c
+Polygon
+Visible
+Public
+
+6.) CryptoQuestTheShardsOfGenesisMarketplace
+0xef805704fd13b0122477211895e418cb9c22e103
+0xef805704fd...e103
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0xef805704fd13b0122477211895e418cb9c22e103
+CryptoQuestTheShardsOfGenesisMarketplace
+0x7e59e3fc320acfae0fbd20789348016729b00edc
+0x7e59e3fc32...0edc
+Polygon
+Visible
+Public
+
+7.)CryptoQuestTheShardsOfGenesisStaking
+0x7ffc728c30192bf6f2f1448e395a8c9f751bc039
+0x7ffc728c30...c039
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0x7ffc728c30192bf6f2f1448e395a8c9f751bc039
+CryptoQuestTheShardsOfGenesisStaking
+0x4915363b9524d103c8910e3c7d5516b9b4d0f333
+0x4915363b95...f333
+Polygon
+Visible
+Public
+
+8.) CryptoQuestTheShardsOfGenesisFarming
+0x822475be2d1b53680ceb3da287a7c608fed591a4
+0x822475be2d...91a4
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0x822475be2d1b53680ceb3da287a7c608fed591a4
+CryptoQuestTheShardsOfGenesisFarming
+0x95e2091ec85d20253a9cc7f37b1308bd56e8732f
+0x95e2091ec8...732f
+Polygon
+Visible
+Public
+
+9.)CryptoQuestTheShardsOfGenesisMMORPG
+0x251ace49f2b106e0746702986e879e404a76f290
+0x251ace49f2...f290
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0x251ace49f2b106e0746702986e879e404a76f290
+CryptoQuestTheShardsOfGenesisMMORPG
+0xc233e56015c1bbcd7fbd58415d11084e7f98f488
+0xc233e56015...f488
+Polygon
+Visible
+Public
+
+10.)CryptoQuestTheShardsOfGenesisWallet
+0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd
+0xf60d96cfa7...43bd
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd
+CryptoQuestTheShardsOfGenesisWallet
+0xcb393b9cb94ac7f35f05e001c4b0d512fc590eb2
+0xcb393b9cb9...0eb2
+Polygon
+Visible
+Public
+
+11.) CryptoQuestTheShardsOfGenesisNFTBook
+0x545ace061a1b64b14641b50cfe317017b01a667b
+0x545ace061a...667b
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0x545ace061a1b64b14641b50cfe317017b01a667b
+0x545ace061a...667b
+0x6b07ad60b1d448d0e1ce9dcb24a85b3ab18b9b1e
+0x6b07ad60b1...9b1e
+Polygon
+Visible
+Public
+
+12.) CQTTokenSaleContract
+0x126d0a70e6413ec44d977c41024a76d84cedb4a4
+0x126d0a70e6...b4a4
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0x126d0a70e6413ec44d977c41024a76d84cedb4a4
+0x126d0a70e6...b4a4
+0xc36fc9872bd271bd80365517958e6f48d3b4fa91
+0xc36fc9872b...fa91
+Polygon
+Visible
+Public
+
+---
+
+## Market Analysis
+
+### Industry Overview
+The global gaming industry is projected to reach $200 billion by 2024, with blockchain gaming becoming a significant segment. The rise of NFTs and play-to-earn models are driving new growth opportunities.
+
+### Target Market
+- **Primary:** Gamers aged 18-35 interested in blockchain technology and NFTs.
+- **Secondary:** Cryptocurrency enthusiasts and blockchain investors.
+
+### Competitive Analysis
+Competitors include Axie Infinity, Decentraland, and The Sandbox. CQTSOG differentiates itself through its immersive gameplay, advanced technological integration, and player-driven economy.
+
+### Market Size and Growth Projections
+![Market Growth Projections](https://www.example.com/market-growth-projections-chart)
+
+### User Personas
+- **Persona 1: Alex**
+  - 25 years old, avid gamer since childhood. Spends 15 hours/week gaming.
+  - Frustrated by "pay-to-win" models where real money is required to progress. Wants to retain value from time invested.
+  - Enjoys MMORPGs for their open worlds and community aspects. Last game was World of Warcraft but lost interest after a few years.
+
+- **Persona 2: Jamie**
+  - 32, has followed cryptocurrency for 5 years and sees the potential of blockchain to revolutionize industries like gaming.
+  - Used to play games more casually but now prefers investing spare income. Looking for new opportunities in emerging technologies.
+  - Intrigued by "play-to-earn" models after learning about Axie Infinity but wants a more engaging gaming experience.
+
+---
+
+## Organization and Management
+
+### Leadership Team
+- **Founder & President:** Jacque Antoine DeGraff
+- **CEO:** Jacque Antoine DeGraff
+- **CTO:** Jacque Antoine DeGraff
+- **Lead Developer:** Jacque Antoine DeGraff
+- **Marketing Director:** Will Hire
+- **Blockchain Specialist:** Will Hire
+
+### Advisors
+Blockchain experts, game design veterans, and financial analysts.
+
+### Team Bios
+- **Jacque Antoine DeGraff:** Founder and President with over 15 years of experience in game development and blockchain technology.
+- **CEO:** Experienced executive with a background in tech startups and game publishing.
+- **CTO:** Tech expert specializing in blockchain integration and scalable architectures.
+- **Lead Developer:** Senior game developer with extensive experience in MMORPGs.
+- **Marketing Director:** Marketing strategist with a track record of successful game launches.
+- **Blockchain Specialist:** Expert in blockchain technologies and smart contracts.
+
+### Organizational Chart
+```mermaid
+graph TD
+    A[Founder & President] --> B[CEO]
+    B --> C[CTO]
+    B --> D[Lead Developer]
+    B --> E[Marketing Director]
+    B --> F[Blockchain Specialist]
 ```
-
-### Directory Descriptions
-
-- **.deps/**: Contains dependencies from npm, particularly OpenZeppelin contracts.
-- **Article/**: Contains files related to articles or publications about CryptoQuest.
-- **src/**: Source code for the front-end application, including components, context, contracts, and utilities.
-- **smartcontracts/**: Contains smart contracts and their artifacts, including compiled JSON files and metadata.
-- **utils/**: Utility scripts and contracts.
-- **metadata/**: Metadata JSON files related to the project.
-- **LICENSE**: License file.
-- **Makefile**: Makefile for building and deployment scripts.
-- **README.md**: Project documentation.
-
-## Conclusion
-
-*CryptoQuest: The Shards of Genesis* is an innovative MMORPG that integrates blockchain technology to offer players true ownership of in-game assets. With dynamic quests, player governance, and a decentralized economy, the game provides a rich and immersive experience. By leveraging cutting-edge technologies like Unity and Unreal Engine 5, CryptoQuest sets a new standard for blockchain-based gaming.
-
-## Contributing
-
-We welcome contributions from the community! If you'd like to contribute to CryptoQuest, please follow these guidelines:
-
-1. Fork the repository and create your branch: `git checkout -b feature/foo`
-2. Commit your changes: `git commit -m 'Add some feature'`
-3. Push to the branch: `git push origin feature/foo`
-4. Open a pull request
-
-Please ensure that your contributions adhere to our [Code of Conduct](link_to_code_of_conduct).
-
-## License
-
-CryptoQuest: The Shards of Genesis is licensed under the [MIT License](link_to_license).
-
-## Repository Structure
-
-The repository for **CryptoQuest: The Shards of Genesis** is organized to provide clear separation of concerns, facilitating development and management of different aspects of the project.
+![Organizational Chart](https://supabase.mermaidchart.com/storage/v1/object/public/chatgpt-diagrams/2024-07-21/174fac08-cb7f-464b-a1ad-42a9ebc3ef3f.png)
+You can edit and save this diagram on the [MermaidChart editor](https://www.mermaidchart.com/app/mermaid-chart-save/2024-07-21/174fac08-cb7f-464b-a1ad-42a9ebc3ef3f).
 
 ---
 
-For more details, visit the [official GitHub repository](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG) and explore the comprehensive [documentation and guides](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/wiki) available.
+## Service or Product Line
+
+### Product
+CryptoQuest: The Shards of Genesis (CQTSOG) is a blockchain-based MMORPG where players can own, trade, and sell in-game assets on decentralized marketplaces.
+
+### Features
+- NFT-based asset ownership
+- Player-driven economy
+- AI-enhanced interactions
+- AR/VR gameplay elements
+- Decentralized player governance
+- Cross-chain interactions for broader ecosystem engagement
+
+### Technology Stack
+- **Blockchain:** Ethereum, Polygon
+- **Game Engine:** Unity, Unreal Engine 5
+- **AI/AR/VR Technologies:** Custom-built solutions and third-party integrations
 
 ---
 
-**Note**: This white paper is a living document and will be updated as the project evolves. Stay tuned for more updates and improvements as we continue to develop and enhance CryptoQuest: The Shards of Genesis.
+## Tokenomics
+
+### CQT (CryptoQuest Token)
+The CryptoQuest ecosystem is powered by the CQT (CryptoQuest Token), an ERC-20 token built on the Ethereum blockchain. The CQT token serves as the primary currency for in-game transactions, player-to-player trades, and interactions with the broader CryptoQuest ecosystem.
+
+### Token Distribution
+- **Total Supply:** 1 billion CQT tokens
+- **Initial Coin Offering (ICO):** 30% of total supply
+- **Community Rewards:** 20% of total supply
+- **Team and Advisors:** 15% of total supply
+- **Ecosystem Development:** 15% of total supply
+- **Marketing and Partnerships:** 10% of total supply
+- **Treasury:** 10% of total supply
+
+### Token Utility
+- **In-Game Transactions:** CQT tokens will be used for purchasing in-game items, services, and land.
+- **Player-to-Player Trades:** Players can use CQT tokens to trade NFT-based assets on the CryptoQuest marketplace.
+- **Governance:** CQT token holders will have a say in the decision-making process for the game's development and ecosystem.
+- **Staking and Rewards:** Players can stake their CQT tokens to earn additional rewards and participate in the game's governance.
+- **Cross-Chain Interactions:** CQT tokens can be used for interactions with other blockchain-based games and platforms, fostering a broader ecosystem.
+
+### Token Release Schedule
+- **ICO:** 20% of tokens released at launch, with the remaining 80% vested over 24 months.
+- **Community Rewards:** 25% of tokens released at launch, 25% vested over 12 months, and 50% vested over 24 months.
+- **Team and Advisors:** 10% of tokens released at launch, 30% vested over 12 months, and 60% vested over 24 months.
+- **Ecosystem Development:** 20% of tokens released at launch, 40% vested over 12 months, and 40% vested over 24 months.
+- **Marketing and Partnerships:** 30% of tokens released at launch, 40% vested over 12 months, and 30% vested over 24 months.
+- **Treasury:** 10% of tokens released at launch, 30% vested over 12 months, and 60% vested over 24 months.
+
+### Token Distribution
+```mermaid
+pie
+title Token Distribution
+"Initial Coin Offering (ICO)": 30
+"Community Rewards": 20
+"Team and Advisors": 15
+"Ecosystem Development": 15
+"Marketing and Partnerships": 10
+"Treasury": 10
+```
+![Token Distribution](https://supabase.mermaidchart.com/storage/v1/object/public/chatgpt-diagrams/2024-07-21/b0de2a51-3a94-4d81-bd5a-6f18e2fa0984.png)
+You can edit and save this diagram on the [MermaidChart editor](https://www.mermaidchart.com/app/mermaid-chart-save/2024-07-21/b0de2a51-3a94-4d81-bd5a-6f18e2fa0984).
 
 ---
 
-*CryptoQuest: The Shards of Genesis* © 2024 CreoDAMO Inc. All rights reserved.
+## Marketing and Sales Strategy
+
+### Marketing Plan
+- **Pre-Launch:** Social media campaigns, influencer partnerships, community engagement on platforms like Discord and Reddit.
+- **Launch:** Virtual events, collaborations with gaming platforms, targeted advertising.
+- **Post-Launch:** Continuous engagement through updates, expansions, and community activities.
+
+### Sales Strategy
+- **In-Game Purchases:** Unique in-game assets sold as NFTs.
+- **Subscriptions:** Premium memberships with exclusive content.
+- **Advertisements:** Partnerships for in-game ads and sponsorships.
+
+### Customer Acquisition Cost (CAC) and Lifetime Value (LTV)
+- **CAC:** $20 per user
+- **LTV:** $200 per user
+
+### Marketing Channels
+- **Social Media:** Targeted ads on Facebook, Instagram, and Twitter.
+- **Influencers:** Collaborations with gaming influencers for live streams and reviews.
+- **Community Engagement:** Active participation and events on Discord and Reddit.
+- **Partnerships:** Strategic partnerships with blockchain platforms and gaming communities.
 
 ---
 
-By following the structure and guidelines outlined in this white paper, developers and contributors can effectively engage with the CryptoQuest project, ensuring a collaborative and innovative development process.
+## Funding Request
+
+### Total Funding Required
+$10,000,000
+
+### Allocation
+- **Development:** $5,000,000
+- **Marketing:** $2,000,000
+- **Operations:** $2,000,000
+- **Contingency:** $1,000,000
+
+### Milestone-Based Funding
+1. **Initial Development:** $2 million to complete core game mechanics and blockchain integration.
+2. **Alpha and Beta Testing:** $1 million for extensive testing phases.
+3. **Launch Preparation:** $2 million for final preparations and marketing campaigns.
+4. **Post-Launch Support:** $3 million for ongoing development and community engagement.
+5. **Expansion and Scaling:** $2 million for expanding features and scaling operations.
+
+---
+
+## Financial Projections
+
+### Revenue Projections
+- **Year 1:** $1,000,000
+- **Year 2:** $5,000,000
+- **Year 3:** $10,000,000
+
+### Expense Projections
+- **Year 1:** $2,500,000
+- **Year
+
+ 2:** $3,000,000
+- **Year 3:** $3,500,000
+
+### Profit/Loss
+- **Year 1:** -$1,500,000
+- **Year 2:** $2,000,000
+- **Year 3:** $6,500,000
+
+### Visual Financial Projections
+```mermaid
+pie
+    title Financial Projections (in millions)
+    "Revenue Year 1": 1
+    "Revenue Year 2": 5
+    "Revenue Year 3": 10
+    "Expenses Year 1": 2.5
+    "Expenses Year 2": 3
+    "Expenses Year 3": 3.5
+    "Profit Year 1": 1.5
+    "Profit Year 2": 2
+    "Profit Year 3": 6.5
+```
+![Financial Projections](https://supabase.mermaidchart.com/storage/v1/object/public/chatgpt-diagrams/2024-07-21/5804fd9f-4c0c-419e-96ad-b34ab5de6b1a.png)
+You can edit and save this diagram on the [MermaidChart editor](https://www.mermaidchart.com/app/mermaid-chart-save/2024-07-21/5804fd9f-4c0c-419e-96ad-b34ab5de6b1a).
+
+### Sensitivity Analysis
+- **Base Case:** Expected growth rate and revenue projections.
+- **Optimistic Case:** 25% higher retention from engaging gameplay fueling 25% higher revenue.
+- **Pessimistic Case:** Delays or lower interest temporarily slowing growth 15-20%.
+
+### Break-Even Analysis
+The project is expected to break even by Year 2 with a user base of 100,000 active players.
+
+### User Growth
+- **Years 1-2:** Leverage network effects of early adopters and ambassador program, focus heavily on community/influencer engagement.
+- **Years 2-3:** Expand to new markets and blockchain platforms to achieve exponential growth.
+
+### Monetization
+- **Initial Focus:** Cosmetic/utility NFT sales with subscription plans introduced in Year 2.
+- **Marketplace Fees and Advertising:** Integrated in Year 3 as economy matures to diversify revenue.
+
+---
+
+## Development Timeline
+
+### Gantt Chart
+```mermaid
+gantt
+    dateFormat  YYYY-MM-DD
+    title       Development Timeline
+
+    section Development
+    Planning            :done, 2023-07-01, 2023-08-01
+    Core Development    :active, 2023-08-02, 2024-06-30
+    Integration         :2024-07-01, 2024-09-30
+
+    section Testing
+    Alpha Testing       :2024-10-01, 2024-11-30
+    Beta Testing        :2024-12-01, 2025-02-28
+
+    section Launch
+    Pre-Launch Marketing:2025-03-01, 2025-04-30
+    Official Launch     :2025-05-01, 2025-05-31
+```
+![Development Timeline](https://supabase.mermaidchart.com/storage/v1/object/public/chatgpt-diagrams/2024-07-21/424f7d6c-09db-4212-ba30-961b146784f3.png)
+You can edit and save this diagram on the [MermaidChart editor](https://www.mermaidchart.com/app/mermaid-chart-save/2024-07-21/424f7d6c-09db-4212-ba30-961b146784f3).
+
+### Detailed Phases
+- **Phase 1:** Initial development (game mechanics, blockchain integration)
+- **Phase 2:** Alpha testing and feedback incorporation
+- **Phase 3:** Beta testing and final optimizations
+- **Phase 4:** Pre-launch marketing and community building
+- **Phase 5:** Official launch and post-launch support
+
+---
+
+## Risk Analysis
+
+### SWOT Analysis
+```mermaid
+graph TB
+    A[SWOT Analysis]
+    A --> B[Strengths]
+    A --> C[Weaknesses]
+    A --> D[Opportunities]
+    A --> E[Threats]
+    
+    B --> B1[Innovative Gameplay]
+    B --> B2[Strong Team]
+    B --> B3[Decentralized Ownership]
+    B --> B4[Advanced Technology Integration]
+    
+    C --> C1[High Development Costs]
+    C --> C2[Technical Complexity]
+    C --> C3[Dependency on Blockchain Adoption]
+    
+    D --> D1[Market Growth]
+    D --> D2[Early Mover Advantage]
+    D --> D3[Increasing Interest in Blockchain Gaming]
+    D --> D4[Partnership Opportunities]
+    
+    E --> E1[Market Volatility]
+    E --> E2[Regulatory Uncertainty]
+    E --> E3[Cybersecurity Threats]
+    E --> E4[Competition]
+```
+![SWOT Analysis](https://supabase.mermaidchart.com/storage/v1/object/public/chatgpt-diagrams/2024-07-21/bcd1b230-c645-4df8-ae6d-c66e6a25b27e.png)
+You can edit and save this diagram on the [MermaidChart editor](https://www.mermaidchart.com/app/mermaid-chart-save/2024-07-21/bcd1b230-c645-4df8-ae6d-c66e6a25b27e).
+
+### Risk Mitigation Strategies
+1. **Financial Risks:** Secure diverse funding sources and maintain a contingency fund.
+2. **Technical Risks:** Employ a robust development process with extensive testing phases and regular updates.
+3. **Market Risks:** Conduct continuous market research and adapt strategies based on player feedback and industry trends.
+4. **Regulatory Risks:** Stay updated on regulatory changes and ensure compliance with all relevant laws and guidelines.
+5. **Cybersecurity Risks:** Implement stringent security measures, conduct regular audits, and educate the community about best practices.
+
+---
+
+## Customer Demographics
+
+### Age
+18-35
+
+### Gender
+Predominantly male, with a growing female player base.
+
+### Location
+Primarily North America and Europe, with expanding interest in Asia.
+
+### Interests
+Gaming, cryptocurrency, technology, and digital art.
+
+### Behavior
+Tech-savvy, early adopters, engaged in online communities, and interested in earning through gaming.
+
+### Demographic Analysis Visualization
+```mermaid
+pie
+    title Customer Demographics
+    "18-24": 40
+    "25-34": 35
+    "35+": 25
+```
+![Customer Demographics](https://supabase.mermaidchart.com/storage/v1/object/public/chatgpt-diagrams/2024-07-21/73869cd1-dbd4-4376-a41b-ad76195e87bd.png)
+You can edit and save this diagram on the [MermaidChart editor](https://www.mermaidchart.com/app/mermaid-chart-save/2024-07-21/73869cd1-dbd4-4376-a41b-ad76195e87bd).
+
+### User Engagement Strategies
+- **Community Building:** Foster a strong community through active engagement on social media, Discord, and Reddit.
+- **Events and Competitions:** Host regular in-game events and competitions to maintain player interest.
+- **Feedback Loops:** Implement feedback mechanisms to continuously improve the game based on player input.
+- **Content Updates:** Regularly release new content, expansions, and features to keep the game fresh and engaging.
+
+---
+
+## Revenue Streams Breakdown
+
+### Primary Revenue Streams
+1. **In-Game Purchases:** Sales of NFTs, character customization, and other digital assets.
+2. **Subscriptions:** Premium memberships offering exclusive content and benefits.
+3. **Advertisements:** Partnerships for in-game advertising and sponsorship deals.
+4. **Marketplace Fees:** Transaction fees from player-to-player trading of NFTs.
+
+### Revenue Streams Visualization
+```mermaid
+pie
+    title Revenue Streams
+    "In-Game Purchases": 50
+    "Subscriptions": 25
+    "Advertisements": 15
+    "Marketplace Fees": 10
+```
+![Revenue Streams](https://supabase.mermaidchart.com/storage/v1/object/public/chatgpt-diagrams/2024-07-21/17eb4cc8-a4a0-40ce-a843-9c44be843dd5.png)
+You can edit and save this diagram on the [MermaidChart editor](https://www.mermaidchart.com/app/mermaid-chart-save/2024-07-21/17eb4cc8-a4a0-40ce-a843-9c44be843dd5).
+
+---
+
+## Appendices
+
+### Appendix A: Glossary of Terms
+- **MMORPG:** Massively Multiplayer Online Role-Playing Game
+- **NFT:** Non-Fungible Token
+- **AR/VR:** Augmented Reality/Virtual Reality
+- **DAO:** Decentralized Autonomous Organization
+- **CAC:** Customer Acquisition Cost
+- **LTV:** Lifetime Value
+
+### Appendix B: Detailed Financial Statements
+- Income statement
+- Balance sheet
+- Cash flow statement
+
+### Appendix C: Technical Specifications
+- Detailed description of the technology stack
+- Blockchain integration process
+- AI/AR/VR technologies utilized
+
+### Appendix D: Market Research Data
+- Surveys and studies on gaming industry trends
+- Analysis of blockchain adoption rates
+- Competitor analysis
+
+### Appendix E: Legal Documents
+- Intellectual property rights
+- Terms of service and privacy policy
+
+
+- Compliance with blockchain regulations
+
+---
+
+## Contact Information
+
+**Founder & President:** Jacque Antoine DeGraff  
+**Company Name:** CreoDAMO Inc.  
+**Location:** Miami, Florida, United States of America  
+**Email:** Jacquedegraff@creodamo.com  
+**Website:** [Updating/Coming Soon]  
+**LinkedIn:** [https://www.linkedin.com/in/jacque-degraff-08529b2a5/]  
+**Twitter:** [https://x.com/CreoDAMO]  
+
+---
+
+This whitepaper outlines the strategic vision, market potential, and financial projections for CryptoQuest: The Shards of Genesis. Our goal is to create a unique and engaging gaming experience that leverages the power of blockchain technology to offer players true ownership and a vibrant, player-driven economy. We are confident in our team's ability to execute this vision and look forward to bringing this innovative game to market.
