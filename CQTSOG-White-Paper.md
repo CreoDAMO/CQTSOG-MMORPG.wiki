@@ -630,8 +630,8 @@ gantt
 
     section Development
     Planning            :done, 2023-07-01, 2023-08-01
-    Core Development    :active, 2023-08-02, 2024-06-30
-    Integration         :2024-07-01, 2024-09-30
+    Core Development    :done, 2023-08-02, 2024-06-30
+    Integration         :active, 2024-07-01, 2024-09-30
 
     section Testing
     Alpha Testing       :2024-10-01, 2024-11-30
