@@ -1,4 +1,4 @@
 # Welcome to the CryptoQuestTheShardsOfGenesisMMORPG wiki!
 
-![CQTSOG-Logo](https://github.com/CreoDAMO/CryptoQuestTheShardsOfGenesisMMORPG/assets/151800081/b8010098-426a-4a03-985c-dac4a0cf43f2)
 
+https://github.com/user-attachments/assets/5d381526-874a-4ca0-9d6c-a7a4bd40a3d4
