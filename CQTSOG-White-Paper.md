@@ -106,7 +106,7 @@ CreoDAMO, standing for Decentralized Asset Management and Optimization, is a vis
 
 ### 8. **CryptoQuestTheShardsOfGenesisMMORPG**
 
-**Address:** `0x251ace49f2b106e0746702986e879e404a76f290`
+**Address:** ``
 
 **Role:** The core game contract managing player interactions, quests, and the overall game logic.
 
@@ -116,7 +116,7 @@ CreoDAMO, standing for Decentralized Asset Management and Optimization, is a vis
 
 ### 9. **CryptoQuestTheShardsOfGenesisWallet**
 
-**Address:** `0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd`
+**Address:** ``
 
 **Role:** Manages the storage and transfer of in-game assets securely.
 
@@ -126,7 +126,7 @@ CreoDAMO, standing for Decentralized Asset Management and Optimization, is a vis
 
 ### 10. **CryptoQuestSwap**
 
-**Address:** `0x7132367941b5f058dc68cee2dbcd356fbaa7d5b4`
+**Address:** ``
 
 **Role:** A decentralized exchange (DEX) allowing players to swap CQT tokens and NFTs.
 
@@ -168,7 +168,7 @@ By integrating these smart contracts, **CryptoQuest: The Shards of Genesis** cre
 This detailed contract architecture ensures that **CryptoQuest: The Shards of Genesis** offers an immersive, interactive, and secure gaming experience, leveraging the full potential of blockchain technology.
 
 ## CryptoQuest MMORPG Smartcontracts
-
+```css
 1.) CryptoQuestTheShardsOfGenesisToken
 0xb30837f54924b88294f524d3e13667396d3f3c8a
 0xb30837f549...3c8a
@@ -352,6 +352,22 @@ Polygon
 Visible
 Public
 
+13.) CryptoQuestTheShardsOfGenesisBookNFTSalesContract
+0xe1df30dbeaf0e895bc5b7efd8b7b9ed91097c8d7
+0xe1df30...97c8d7
+Polygon
+Visible
+Public
+
+ERC1967Proxy
+0xe1df30dbeaf0e895bc5b7efd8b7b9ed91097c8d7
+0xe1df30...97c8d7
+0x8206b3a98dbd4e3cd767e0e5caba6c6af68044c8
+0x8206b3...8044c8
+Polygon
+Visible
+Public
+```
 ---
 
 ## Market Analysis
