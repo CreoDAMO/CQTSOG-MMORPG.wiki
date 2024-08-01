@@ -32,154 +32,162 @@ CreoDAMO, standing for Decentralized Asset Management and Optimization, is a vis
 - **Transparency:** Ensuring fairness and clarity in all aspects of the game.
 - **Community:** Building a strong, inclusive community where players have a voice.
 
-# CQTSOG MMORPG 
+### CryptoQuest Contract Interaction Outline
 
-### 1. **CryptoQuestTheShardsOfGenesisToken (CQT)**
+To help you understand the functionalities and interactions between the various contracts in the CryptoQuest ecosystem on the Polygon network, here's a detailed breakdown:
 
-**Address:** ``
+### Contract Overview
 
-**Role:** This ERC20 token serves as the primary in-game currency. Players use CQT to purchase items, pay for services, and participate in various game activities.
+1. **CryptoQuestTheShardsOfGenesisToken (CQT)**
+   - **Address**: `0xb30837f54924b88294f524d3e13667396d3f3c8a`
+   - **Purpose**: Main utility token for the CryptoQuest ecosystem.
 
-**Key Functions:**
-- **Minting and Burning:** Allows the creation and destruction of tokens, controlled by the game’s economic policies.
-- **Transfers:** Standard ERC20 transfer functions for in-game transactions.
+2. **CryptoQuestTheShardsOfGenesisNFT**
+   - **Address**: `0xc641573148e62d88a2374ffe97391f849cea8ff5`
+   - **Purpose**: Main contract for managing NFT assets within the game.
 
-### 2. **CryptoQuestTheShardsOfGenesisNFT**
+3. **CryptoQuestTheShardsOfGenesisCollectionNFT**
+   - **Address**: `0x5ce6de14eaa1906163c5de4e57302fee8f5d2812`
+   - **Purpose**: Manages collections of NFTs, possibly for grouping related assets.
 
-**Address:** ``
+4. **TimelockControllerUpgradeable**
+   - **Address**: `0x2b5949f0540884c67c1f169b9f535571656e6695`
+   - **Purpose**: Implements a time-lock mechanism for contract upgrades and governance decisions.
 
-**Role:** Represents unique in-game assets like characters, weapons, and other collectibles. Each NFT has unique attributes and can be traded or sold in the marketplace.
+5. **CryptoQuestTheShardsOfGenesisDAO**
+   - **Address**: `0x7c3dddd47c29d213458abf9eb23fe50d95fa5205`
+   - **Purpose**: Facilitates community-led governance and proposals for upgrades.
 
-**Key Functions:**
-- **Minting and Burning:** Creates and destroys NFTs as players acquire and use them.
-- **Transfer and Approval:** Standard ERC721 functions for transferring and approving NFTs.
+6. **CryptoQuestTheShardsOfGenesisMarketplace**
+   - **Address**: `0xef805704fd13b0122477211895e418cb9c22e103`
+   - **Purpose**: Marketplace for secure trading of NFT assets.
 
-### 3. ****
+7. **CryptoQuestTheShardsOfGenesisStaking**
+   - **Address**: `0x7ffc728c30192bf6f2f1448e395a8c9f751bc039`
+   - **Purpose**: Incentivizes long-term holding of CQT through staking rewards.
 
-**Address:** ``
+8. **CryptoQuestTheShardsOfGenesisFarming**
+   - **Address**: `0x822475be2d1b53680ceb3da287a7c608fed591a4`
+   - **Purpose**: Provides liquidity mining rewards to users.
 
-**Role:** This contract manages collections of NFTs, such as bundles or sets that players can collect for rewards or bonuses.
+9. **CryptoQuestTheShardsOfGenesisMMORPG**
+   - **Address**: `0x251ace49f2b106e0746702986e879e404a76f290`
+   - **Purpose**: Core logic and rules of the virtual world are coded here.
 
-**Key Functions:**
-- **Minting Collections:** Allows the creation of collections of NFTs.
-- **Rewards:** Distributes rewards based on completed collections.
+10. **CryptoQuestTheShardsOfGenesisWallet**
+    - **Address**: `0xf60d96cfa71c6fe7fe18ca028041ca7f42b543bd`
+    - **Purpose**: Manages player accounts, inventories, and integrates with compatible crypto wallets.
 
-### 4. **CryptoQuestTheShardsOfGenesisDAO**
+11. **CryptoQuestTheShardsOfGenesisNFTBook**
+    - **Address**: `0x545ace061a1b64b14641b50cfe317017b01a667b`
+    - **Purpose**: Specific contract for book-related NFTs, likely providing unique assets.
 
-**Address:** ``
+12. **CQTTokenSaleContract**
+    - **Address**: `0x126d0a70e6413ec44d977c41024a76d84cedb4a4`
+    - **Purpose**: Manages the sale of CQT tokens to investors or users.
 
-**Role:** Manages community governance, allowing players to vote on game updates, features, and policies.
+13. **CryptoQuestTheShardsOfGenesisBookNFTSalesContract**
+    - **Address**: `0xe1df30dbeaf0e895bc5b7efd8b7b9ed91097c8d7`
+    - **Purpose**: Manages the sale of book NFTs, facilitating tiered pricing and payment in various tokens.
 
-**Key Functions:**
-- **Proposal Creation:** Players can create proposals for changes or new features.
-- **Voting:** Players vote on proposals, and decisions are executed based on the outcomes.
+### Interaction Summary
 
-### 5. **CryptoQuestTheShardsOfGenesisMarketplace**
+#### Governance and Upgrades
+- **CryptoQuestTheShardsOfGenesisDAO** works with **TimelockControllerUpgradeable** to manage governance and upgrades. Proposals made by the DAO are subject to a time-lock before execution, ensuring community review and preventing hasty changes.
 
-**Address:** ``
+#### NFT Management
+- **CryptoQuestTheShardsOfGenesisNFT** manages the main NFT assets within the game.
+- **CryptoQuestTheShardsOfGenesisCollectionNFT** handles collections or groups of NFTs.
+- **CryptoQuestTheShardsOfGenesisBookNFTSalesContract** facilitates the sale of book-related NFTs using different payment tokens.
 
-**Role:** Facilitates the buying, selling, and trading of NFTs and other in-game assets.
+#### Market and Trade
+- **CryptoQuestTheShardsOfGenesisMarketplace** provides a secure platform for players to trade NFTs.
 
-**Key Functions:**
-- **Listing and Bidding:** Allows players to list items for sale and place bids.
-- **Transactions:** Handles the transfer of assets and payments between players.
+#### Token Incentives
+- **CryptoQuestTheShardsOfGenesisStaking** and **CryptoQuestTheShardsOfGenesisFarming** offer rewards for staking and providing liquidity, encouraging long-term participation.
 
-### 6. **CryptoQuestTheShardsOfGenesisStaking**
+#### Game Logic and Player Interaction
+- **CryptoQuestTheShardsOfGenesisMMORPG** contains the core game logic and rules, interacting closely with player-managed assets and accounts through **CryptoQuestTheShardsOfGenesisWallet**.
 
-**Address:** ``
+#### Token Sales
+- **CQTTokenSaleContract** manages the distribution of CQT tokens, essential for in-game transactions and governance.
 
-**Role:** Allows players to stake CQT tokens to earn rewards, including interest and exclusive in-game items.
+### Sample Interaction
 
-**Key Functions:**
-- **Staking and Unstaking:** Players can lock up their tokens for a period to earn rewards.
-- **Reward Distribution:** Distributes staking rewards based on the amount and duration of the stake.
+Here's a script that demonstrates how to add a new tier in the `CryptoQuestTheShardsOfGenesisBookNFTSalesContract` and then buy an NFT using WETH.
 
-### 7. **CryptoQuestTheShardsOfGenesisFarming**
+```javascript
+const { ethers } = require("ethers");
 
-**Address:** ``
+async function addAndBuyNFT() {
+    const provider = new ethers.providers.JsonRpcProvider("https://polygon-rpc.com");
+    const privateKey = "YOUR_PRIVATE_KEY";
+    const wallet = new ethers.Wallet(privateKey, provider);
 
-**Role:** Implements farming mechanics where players can earn passive income by cultivating virtual lands and resources.
+    // Addresses
+    const salesContractAddress = "0xe1df30dbeaf0e895bc5b7efd8b7b9ed91097c8d7";
+    const nftContractAddress = "0xc641573148e62d88a2374ffe97391f849cea8ff5";
+    const wethAddress = "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619";
 
-**Key Functions:**
-- **Resource Management:** Players plant, grow, and harvest virtual crops.
-- **Yield Distribution:** Rewards players based on their farming productivity.
+    // ABIs
+    const salesContractABI = [/* Add ABI here */];
+    const nftContractABI = [/* Add ABI here */];
 
-### 8. **CryptoQuestTheShardsOfGenesisMMORPG**
+    const salesContract = new ethers.Contract(salesContractAddress, salesContractABI, wallet);
+    const nftContract = new ethers.Contract(nftContractAddress, nftContractABI, wallet);
 
-**Address:** ``
+    // Add a new tier
+    const price = ethers.utils.parseUnits("100", 18); // Example price in Wei
+    const supply = 1000; // Example supply
 
-**Role:** The core game contract managing player interactions, quests, and the overall game logic.
+    let tx = await salesContract.addTier(price, supply);
+    await tx.wait();
+    console.log("Tier added successfully");
 
-**Key Functions:**
-- **Player Management:** Handles player creation, progress tracking, and attributes.
-- **Quest Management:** Manages quests, including assignment, progress, and rewards.
+    // Approve WETH for payment
+    const wethContract = new ethers.Contract(wethAddress, ["function approve(address spender, uint256 amount) public returns (bool)"], wallet);
+    await wethContract.approve(salesContractAddress, price);
 
-### 9. **CryptoQuestTheShardsOfGenesisWallet**
+    // Metadata
+    const uri = "ipfs://YOUR_METADATA_URI";
+    const metadata = {
+        chapter: "Chapter 1",
+        character: "Hero",
+        location: "Fantasy Land",
+        element: "Fire",
+        rarity: "Rare"
+    };
 
-**Address:** ``
+    // Buy NFT
+    const tierId = 0; // Example tier ID
+    tx = await salesContract.buyNFT(tierId, wethAddress, uri, metadata);
+    await tx.wait();
+    console.log("NFT purchased successfully");
+}
 
-**Role:** Manages the storage and transfer of in-game assets securely.
+addAndBuyNFT().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+});
+```
 
-**Key Functions:**
-- **Multi-Signature Transactions:** Ensures secure handling of large transactions and game funds.
-- **Asset Management:** Central repository for game assets, providing security and transparency.
+### Conclusion
 
-### 10. **CryptoQuestSwap**
-
-**Address:** ``
-
-**Role:** A decentralized exchange (DEX) allowing players to swap CQT tokens and NFTs.
-
-**Key Functions:**
-- **Liquidity Management:** Manages liquidity pools for various tokens and assets.
-- **Swapping:** Facilitates the exchange of tokens and NFTs between players.
-
-## How They Work Together
-
-1. **Economy and Transactions:**
-    - Players use CQT tokens for transactions facilitated by the **CryptoQuestTheShardsOfGenesisToken** contract.
-    - The **CryptoQuestSwap** contract enables players to exchange tokens and NFTs, providing liquidity and ease of trade.
-
-2. **Asset Ownership:**
-    - NFTs representing unique items, characters, and land are managed by the **CryptoQuestTheShardsOfGenesisNFT** and **CryptoQuestTheShardsOfGenesisCollectionNFT** contracts.
-    - These assets can be traded on the **CryptoQuestTheShardsOfGenesisMarketplace**.
-
-3. **Player Interaction and Governance:**
-    - Players participate in game governance through the **CryptoQuestTheShardsOfGenesisDAO**, voting on proposals that influence game development.
-    - The **CryptoQuestTheShardsOfGenesisMMORPG** contract manages the core gameplay, including player attributes, quests, and progression.
-
-4. **Staking and Farming:**
-    - Players can stake their CQT tokens using the **CryptoQuestTheShardsOfGenesisStaking** contract to earn rewards.
-    - The **CryptoQuestTheShardsOfGenesisFarming** contract allows players to cultivate virtual lands, earning passive income from their efforts.
-
-5. **Security and Asset Management:**
-    - The **CryptoQuestTheShardsOfGenesisWallet** ensures the secure management of game assets and large transactions, providing transparency and security for the entire ecosystem.
-
-## Creating an Exciting Gaming Experience
-
-By integrating these smart contracts, **CryptoQuest: The Shards of Genesis** creates a dynamic and engaging gaming experience:
-
-- **True Ownership:** Players have full control over their in-game assets, which are represented as NFTs on the blockchain.
-- **Decentralized Economy:** The in-game marketplace and swap features ensure a vibrant, player-driven economy.
-- **Player Governance:** Through the DAO, players have a direct influence on the game’s evolution, fostering a strong community and sense of ownership.
-- **Innovative Gameplay:** The integration of staking, farming, and unique NFTs adds depth to the gameplay, offering numerous ways to engage and earn within the game world.
-- **Secure Transactions:** Robust security measures ensure that all transactions and asset management are conducted transparently and safely.
-
-This detailed contract architecture ensures that **CryptoQuest: The Shards of Genesis** offers an immersive, interactive, and secure gaming experience, leveraging the full potential of blockchain technology.
+This setup provides a robust framework for managing NFTs, tokens, governance, and marketplace interactions within the CryptoQuest ecosystem. By leveraging smart contracts on the Polygon network, you ensure transparency, security, and decentralization, enhancing the overall user experience and engagement. If you have any specific configurations or need further assistance, feel free to ask!
 
 ## CryptoQuest MMORPG Smartcontracts
 ```css
 1.) CryptoQuestTheShardsOfGenesisToken
-0xb30837f54924b88294f524d3e13667396d3f3c8a
+
 0xb30837f549...3c8a
 Polygon
 Visible
 Public
 
 ERC1967Proxy(CQT)
-0xb30837f54924b88294f524d3e13667396d3f3c8a
+
 CryptoQuestTheShardsOfGenesisToken
-0x94ef57abfbff1ad70bd00a921e1d2437f31c1665
+
 0x94ef57abfb...1665
 Polygon
 Visible
