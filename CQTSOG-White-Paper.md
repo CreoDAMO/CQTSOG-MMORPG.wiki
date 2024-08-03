@@ -39,15 +39,15 @@ To help you understand the functionalities and interactions between the various 
 ### Contract Overview
 
 1. **CryptoQuestTheShardsOfGenesisToken (CQT)**
-   - **Address**: `0xb30837f54924b88294f524d3e13667396d3f3c8a`
+   - **Address**: ``
    - **Purpose**: Main utility token for the CryptoQuest ecosystem.
 
 2. **CryptoQuestTheShardsOfGenesisNFT**
-   - **Address**: `0xc641573148e62d88a2374ffe97391f849cea8ff5`
+   - **Address**: ``
    - **Purpose**: Main contract for managing NFT assets within the game.
 
 3. **CryptoQuestTheShardsOfGenesisCollectionNFT**
-   - **Address**: `0x5ce6de14eaa1906163c5de4e57302fee8f5d2812`
+   - **Address**: ``
    - **Purpose**: Manages collections of NFTs, possibly for grouping related assets.
 
 4. **TimelockControllerUpgradeable**
@@ -112,64 +112,6 @@ To help you understand the functionalities and interactions between the various 
 #### Token Sales
 - **CQTTokenSaleContract** manages the distribution of CQT tokens, essential for in-game transactions and governance.
 
-### Sample Interaction
-
-Here's a script that demonstrates how to add a new tier in the `CryptoQuestTheShardsOfGenesisBookNFTSalesContract` and then buy an NFT using WETH.
-
-```javascript
-const { ethers } = require("ethers");
-
-async function addAndBuyNFT() {
-    const provider = new ethers.providers.JsonRpcProvider("https://polygon-rpc.com");
-    const privateKey = "YOUR_PRIVATE_KEY";
-    const wallet = new ethers.Wallet(privateKey, provider);
-
-    // Addresses
-    const salesContractAddress = "0xe1df30dbeaf0e895bc5b7efd8b7b9ed91097c8d7";
-    const nftContractAddress = "0xc641573148e62d88a2374ffe97391f849cea8ff5";
-    const wethAddress = "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619";
-
-    // ABIs
-    const salesContractABI = [/* Add ABI here */];
-    const nftContractABI = [/* Add ABI here */];
-
-    const salesContract = new ethers.Contract(salesContractAddress, salesContractABI, wallet);
-    const nftContract = new ethers.Contract(nftContractAddress, nftContractABI, wallet);
-
-    // Add a new tier
-    const price = ethers.utils.parseUnits("100", 18); // Example price in Wei
-    const supply = 1000; // Example supply
-
-    let tx = await salesContract.addTier(price, supply);
-    await tx.wait();
-    console.log("Tier added successfully");
-
-    // Approve WETH for payment
-    const wethContract = new ethers.Contract(wethAddress, ["function approve(address spender, uint256 amount) public returns (bool)"], wallet);
-    await wethContract.approve(salesContractAddress, price);
-
-    // Metadata
-    const uri = "ipfs://YOUR_METADATA_URI";
-    const metadata = {
-        chapter: "Chapter 1",
-        character: "Hero",
-        location: "Fantasy Land",
-        element: "Fire",
-        rarity: "Rare"
-    };
-
-    // Buy NFT
-    const tierId = 0; // Example tier ID
-    tx = await salesContract.buyNFT(tierId, wethAddress, uri, metadata);
-    await tx.wait();
-    console.log("NFT purchased successfully");
-}
-
-addAndBuyNFT().catch((error) => {
-    console.error(error);
-    process.exitCode = 1;
-});
-```
 
 ### Conclusion
 
@@ -411,10 +353,10 @@ Competitors include Axie Infinity, Decentraland, and The Sandbox. CQTSOG differe
 ### Leadership Team
 - **Founder & President:** Jacque Antoine DeGraff
 - **CEO:** Jacque Antoine DeGraff
-- **CTO:** Jacque Antoine DeGraff
-- **Lead Developer:** Jacque Antoine DeGraff
-- **Marketing Director:** Will Hire
-- **Blockchain Specialist:** Will Hire
+- **CTO:** To Be Announced
+- **Lead Developer:** To be Announced
+- **Marketing Director:** To Be Announced
+- **Blockchain Specialist:** To Be Announced
 
 ### Advisors
 Blockchain experts, game design veterans, and financial analysts.
